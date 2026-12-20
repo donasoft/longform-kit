@@ -1,0 +1,12 @@
+{
+  "style_id": "github-3d-skyline",
+  "title_zh": "开源贡献 3D 天际线",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#060D14",
+    "#10B981",
+    "#34D399",
+    "#FACC15",
+    "#E2E8F0"
+  ]
+}

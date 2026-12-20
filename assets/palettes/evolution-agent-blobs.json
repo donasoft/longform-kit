@@ -1,0 +1,13 @@
+{
+  "style_id": "evolution-agent-blobs",
+  "title_zh": "进化智能体斑点模拟",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#1B1C1E",
+    "#F6F3EB",
+    "#F4EC66",
+    "#4799BF",
+    "#EF705B",
+    "#FFBD29"
+  ]
+}

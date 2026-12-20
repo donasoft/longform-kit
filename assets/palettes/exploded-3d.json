@@ -1,0 +1,13 @@
+{
+  "style_id": "exploded-3d",
+  "title_zh": "液冷计算节点三维剖视",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#101C29",
+    "#C7D4DE",
+    "#E58649",
+    "#42D7FF",
+    "#63F5BD",
+    "#FFC266"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "style_id": "civic-infra-exploded",
+  "title_zh": "市政基础设施爆炸分解动画",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#041626",
+    "#126479",
+    "#73DDE8",
+    "#FF9845",
+    "#FFE0A1",
+    "#F6FAFF"
+  ]
+}

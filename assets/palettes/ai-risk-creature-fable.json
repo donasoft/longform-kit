@@ -1,0 +1,13 @@
+{
+  "style_id": "ai-risk-creature-fable",
+  "title_zh": "卡通寓言与思想实验动画",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#0D0A12",
+    "#FA202C",
+    "#741526",
+    "#FFF0CB",
+    "#FFC34D",
+    "#599F95"
+  ]
+}

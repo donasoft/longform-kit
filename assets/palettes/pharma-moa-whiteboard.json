@@ -1,0 +1,14 @@
+{
+  "style_id": "pharma-moa-whiteboard",
+  "title_zh": "药理作用机制白板",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FFFFFF",
+    "#131315",
+    "#39B7F6",
+    "#F3B4A7",
+    "#247E55",
+    "#8346B5",
+    "#C82B39"
+  ]
+}

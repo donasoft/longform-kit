@@ -1,0 +1,11 @@
+{
+  "script_path": "/path/to/opening-pilot/script.md",
+  "title": "土豆姐（Lauren Tan / @poteto）编程提示词整理",
+  "out_dir": "/path/to/opening-pilot",
+  "voice": "Cherry",
+  "output_lang": "zh",
+  "speed": 1.1,
+  "target_lufs": -16,
+  "gap_seconds": 0.24,
+  "tail_hold_seconds": 1.5
+}

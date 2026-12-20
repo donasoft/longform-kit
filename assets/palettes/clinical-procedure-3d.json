@@ -1,0 +1,12 @@
+{
+  "style_id": "clinical-procedure-3d",
+  "title_zh": "临床手术／分娩流程 3D",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#072A34",
+    "#12666B",
+    "#ECA378",
+    "#D87561",
+    "#FFF6E9"
+  ]
+}

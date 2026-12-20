@@ -1,0 +1,14 @@
+{
+  "style_id": "llm-transformer-3d",
+  "title_zh": "三维矩阵与数学可视化",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#080808",
+    "#FAF9F5",
+    "#58C4DD",
+    "#83C167",
+    "#FC6255",
+    "#FFFF00",
+    "#FFE36A"
+  ]
+}

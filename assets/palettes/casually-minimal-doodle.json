@@ -1,0 +1,16 @@
+{
+  "style_id": "casually-minimal-doodle",
+  "title_zh": "极简涂鸦冷幽默科普",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FFFFFF",
+    "#000000",
+    "#79C9FF",
+    "#F40000",
+    "#F7BA61",
+    "#C5ECFD",
+    "#FAFF0C",
+    "#BB3EE0",
+    "#75FF59"
+  ]
+}

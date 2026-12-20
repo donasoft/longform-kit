@@ -1,0 +1,13 @@
+{
+  "style_id": "naval-convoy-chart",
+  "title_zh": "海战船队航迹图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#121725",
+    "#454F65",
+    "#B6B9C2",
+    "#F4EDDA",
+    "#AB3026",
+    "#EBA755"
+  ]
+}

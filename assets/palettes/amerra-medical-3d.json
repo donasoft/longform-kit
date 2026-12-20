@@ -1,0 +1,17 @@
+{
+  "style_id": "amerra-medical-3d",
+  "title_zh": "三维医疗器官与药理剖视",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#E4FFF6",
+    "#81C8B8",
+    "#204C3D",
+    "#FDD0C5",
+    "#FBD4DA",
+    "#FBEF56",
+    "#A7364F",
+    "#502628",
+    "#BBDFE6",
+    "#745F5E"
+  ]
+}

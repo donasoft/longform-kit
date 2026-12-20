@@ -1,0 +1,13 @@
+{
+  "style_id": "military-toe-cards",
+  "title_zh": "编制装备卡组图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#101913",
+    "#F8EBC7",
+    "#697345",
+    "#0B3531",
+    "#F6A435",
+    "#C33922"
+  ]
+}

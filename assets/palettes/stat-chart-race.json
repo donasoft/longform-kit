@@ -1,0 +1,14 @@
+{
+  "style_id": "stat-chart-race",
+  "title_zh": "动态排行榜赛跑图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FFFFFF",
+    "#131D32",
+    "#40B6B3",
+    "#F47358",
+    "#DA407C",
+    "#265AF1",
+    "#FFB734"
+  ]
+}

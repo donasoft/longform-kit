@@ -1,0 +1,15 @@
+{
+  "style_id": "satire-punch-explainer",
+  "title_zh": "高能吐槽硬核科普",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#020202",
+    "#5DDDE5",
+    "#F8F8F4",
+    "#FF3D41",
+    "#4DE983",
+    "#62A6FF",
+    "#FF863D",
+    "#FFD454"
+  ]
+}

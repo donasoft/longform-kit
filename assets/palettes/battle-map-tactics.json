@@ -1,0 +1,14 @@
+{
+  "style_id": "battle-map-tactics",
+  "title_zh": "立体战役推演地图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#E5CB99",
+    "#9F192C",
+    "#184C98",
+    "#F5C765",
+    "#FFF4D7",
+    "#488F91",
+    "#312016"
+  ]
+}

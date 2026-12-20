@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RenderInput",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "scene_dir": {
+      "type": "string",
+      "description": "含 base_lib.js 与 scenes.js"
+    },
+    "timeline_path": {
+      "type": "string"
+    },
+    "audio_path": {
+      "type": "string"
+    },
+    "width": {
+      "type": "integer",
+      "default": 1920
+    },
+    "height": {
+      "type": "integer",
+      "default": 1080
+    },
+    "fps": {
+      "type": "integer",
+      "default": 30
+    },
+    "chapter_kind": {
+      "type": "string",
+      "enum": [
+        "opening",
+        "body",
+        "closing"
+      ],
+      "default": "opening",
+      "description": "opening 开头章（可画开头角标）；body 正文章节；closing 独立结尾章（可追加品牌落版卡）"
+    },
+    "brand": {
+      "description": "个人品牌：对象（字段见 brand.schema.json，可只写要覆盖的字段）或 false（本次关闭品牌）。不传时依次看 brand_path、环境变量 LONGFORM_BRAND_PATH、~/.config/longform-kit/brand.json。",
+      "oneOf": [
+        {
+          "type": "boolean",
+          "enum": [
+            false
+          ]
+        },
+        {
+          "$ref": "brand.schema.json"
+        }
+      ]
+    },
+    "brand_path": {
+      "type": "string",
+      "description": "品牌配置 JSON 文件路径"
+    },
+    "outro_card": {
+      "type": "boolean",
+      "description": "true：非 closing 章节也追加品牌落版卡；false：closing 章节也不追加"
+    },
+    "title": {
+      "type": "string"
+    },
+    "tail_hold_seconds": {
+      "type": "number",
+      "default": 1.5
+    },
+    "out_path": {
+      "type": "string"
+    },
+    "review_dir": {
+      "type": "string"
+    },
+    "chrome_path": {
+      "type": "string"
+    },
+    "puppeteer_path": {
+      "type": "string"
+    },
+    "style_id": {
+      "type": "string",
+      "default": "desktop-stickman-studio",
+      "description": "画风 id；有运行时时自动注入色板与 runtime"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "full",
+        "keyframes"
+      ],
+      "default": "full",
+      "description": "full=30fps 正式渲染；keyframes=每句中点关键帧快检"
+    },
+    "output_lang": {
+      "type": "string",
+      "enum": [
+        "zh",
+        "en"
+      ],
+      "default": "zh",
+      "description": "输出语言；影响渲染 HTML lang。默认 zh。字幕断行中英文均支持"
+    },
+    "lang": {
+      "type": "string",
+      "description": "output_lang 的别名"
+    },
+    "assets_root": {
+      "type": "string"
+    },
+    "keyframe_points": {
+      "type": "string"
+    },
+    "times": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "record_boxes": {
+      "type": "boolean"
+    },
+    "out_dir": {
+      "type": "string",
+      "description": "keyframes 模式输出目录"
+    }
+  },
+  "required": [
+    "scene_dir",
+    "timeline_path",
+    "audio_path",
+    "out_path",
+    "title"
+  ]
+}

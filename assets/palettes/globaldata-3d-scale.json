@@ -1,0 +1,14 @@
+{
+  "style_id": "globaldata-3d-scale",
+  "title_zh": "纯黑摄影棚级 3D 尺度排队对比",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#000000",
+    "#545454",
+    "#343434",
+    "#C0B9B3",
+    "#BABDC4",
+    "#C3B09C",
+    "#F4F4F4"
+  ]
+}

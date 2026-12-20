@@ -1,0 +1,12 @@
+{
+  "style_id": "inflation-basket-shrink",
+  "title_zh": "通胀缩水与百元购买力变迁",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FFCF36",
+    "#101116",
+    "#FFF6DE",
+    "#C42021",
+    "#AB732B"
+  ]
+}

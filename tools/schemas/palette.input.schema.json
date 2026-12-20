@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PaletteInput",
+  "type": "object",
+  "properties": {
+    "style_id": {
+      "type": "string"
+    },
+    "aspect": {
+      "type": "string",
+      "enum": [
+        "landscape",
+        "portrait"
+      ]
+    },
+    "manifest_path": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "style_id"
+  ]
+}

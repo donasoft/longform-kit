@@ -1,0 +1,15 @@
+{
+  "style_id": "empire-rank-timeline",
+  "title_zh": "帝国排行时间轴",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#393E41",
+    "#5CABCB",
+    "#EBEBEB",
+    "#FF8083",
+    "#F5B840",
+    "#389672",
+    "#9369BA",
+    "#E94C58"
+  ]
+}

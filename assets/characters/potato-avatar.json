@@ -1,0 +1,17 @@
+{
+  "id": "potato-avatar",
+  "title_zh": "土豆姐头像",
+  "js_path": "runtimes/desktop-stickman-studio/components/potato-avatar.js",
+  "exports": [
+    {
+      "name": "potatoAvatar",
+      "signature": "potatoAvatar(ax,ay,sc=1)",
+      "params": "中心坐标与缩放"
+    }
+  ],
+  "style_id": "desktop-stickman-studio",
+  "runtime": "runtimes/desktop-stickman-studio",
+  "call_example": "LFK.potatoAvatar(/* see signature */)",
+  "code_path": "runtimes/desktop-stickman-studio/components/potato-avatar.js",
+  "code_bytes": 875
+}

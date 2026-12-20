@@ -1,0 +1,12 @@
+{
+  "style_id": "side-hustle-scoreboard",
+  "title_zh": "商业回报排行计分板",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#DCEAF7",
+    "#1E4E8C",
+    "#FFFFFF",
+    "#D4AF37",
+    "#0F172A"
+  ]
+}

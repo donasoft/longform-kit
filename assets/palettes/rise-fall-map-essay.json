@@ -1,0 +1,16 @@
+{
+  "style_id": "rise-fall-map-essay",
+  "title_zh": "粗线扁平历史人物与版图叙事",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#F57783",
+    "#067447",
+    "#F5CD4B",
+    "#010026",
+    "#3CD96C",
+    "#F3B351",
+    "#181419",
+    "#FFF6D9",
+    "#679FA4"
+  ]
+}

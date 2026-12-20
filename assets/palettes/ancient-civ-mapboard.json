@@ -1,0 +1,13 @@
+{
+  "style_id": "ancient-civ-mapboard",
+  "title_zh": "上古文明地图板",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FCF8EE",
+    "#211711",
+    "#E61710",
+    "#E4BD78",
+    "#87B9BB",
+    "#203D62"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "style_id": "engineering-force-diagram",
+  "title_zh": "工程受力图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#073782",
+    "#080F28",
+    "#900037",
+    "#49DEFF",
+    "#FFD458",
+    "#FAFCFF"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "style_id": "border-microcartography",
+  "title_zh": "边界微地理图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#0D304E",
+    "#768445",
+    "#DFCB96",
+    "#D00D30",
+    "#050507",
+    "#FFFFFF"
+  ]
+}

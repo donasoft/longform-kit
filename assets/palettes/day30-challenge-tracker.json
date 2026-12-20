@@ -1,0 +1,12 @@
+{
+  "style_id": "day30-challenge-tracker",
+  "title_zh": "30 天副业挑战实测榜",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#F2EFE9",
+    "#DDD7CC",
+    "#D97706",
+    "#059669",
+    "#18181B"
+  ]
+}

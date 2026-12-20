@@ -1,0 +1,13 @@
+{
+  "style_id": "motorsport-crash-replay",
+  "title_zh": "赛车事故三维复盘",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#E71024",
+    "#1353C7",
+    "#FFC328",
+    "#58595D",
+    "#0B1018",
+    "#F7FAFF"
+  ]
+}

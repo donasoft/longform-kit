@@ -1,0 +1,14 @@
+{
+  "style_id": "metro-line-growth",
+  "title_zh": "地铁线路年代生长图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#ACCCDF",
+    "#DEDEDC",
+    "#EC1625",
+    "#1244C7",
+    "#008949",
+    "#E7AA00",
+    "#101216"
+  ]
+}

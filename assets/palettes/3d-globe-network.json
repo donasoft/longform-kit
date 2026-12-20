@@ -1,0 +1,13 @@
+{
+  "style_id": "3d-globe-network",
+  "title_zh": "三维全球网络与光缆",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#142235",
+    "#344A61",
+    "#ECF2F6",
+    "#1761AB",
+    "#65CEDD",
+    "#FFAD52"
+  ]
+}

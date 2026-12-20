@@ -1,0 +1,17 @@
+{
+  "id": "sticky-note",
+  "title_zh": "暖黄便签",
+  "js_path": "runtimes/desktop-stickman-studio/components/sticky-note.js",
+  "exports": [
+    {
+      "name": "stickyNote",
+      "signature": "stickyNote(cx,cy,opts)",
+      "params": "opts.heading/lines[{text,size,weight,color,underline,gap}]/w/h/rotate"
+    }
+  ],
+  "style_id": "desktop-stickman-studio",
+  "runtime": "runtimes/desktop-stickman-studio",
+  "call_example": "LFK.stickyNote(/* see signature */)",
+  "code_path": "runtimes/desktop-stickman-studio/components/sticky-note.js",
+  "code_bytes": 1533
+}

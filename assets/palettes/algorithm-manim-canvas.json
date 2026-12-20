@@ -1,0 +1,14 @@
+{
+  "style_id": "algorithm-manim-canvas",
+  "title_zh": "算法路径可视化画布",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#100D25",
+    "#361080",
+    "#7B32E3",
+    "#D9C6FF",
+    "#A7C5FF",
+    "#FFF568",
+    "#FFFBFF"
+  ]
+}

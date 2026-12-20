@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TTSInput",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "script_path": {
+      "type": "string",
+      "description": "已确认口播稿路径；与 lines 二选一"
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "title": {
+      "type": "string"
+    },
+    "voice": {
+      "type": "string",
+      "default": "Cherry",
+      "description": "qwen3-tts-flash 音色。中英文均可用 Cherry；英文也可选 Ethan（男声）、Chelsie / Serena（女声）"
+    },
+    "language_type": {
+      "type": "string",
+      "enum": [
+        "Chinese",
+        "English",
+        "Auto"
+      ],
+      "description": "DashScope language_type。也可用 output_lang / lang：zh→Chinese，en→English。默认 Chinese"
+    },
+    "output_lang": {
+      "type": "string",
+      "enum": [
+        "zh",
+        "en"
+      ],
+      "description": "输出语言简写；与 language_type 等价映射。默认 zh"
+    },
+    "lang": {
+      "type": "string",
+      "description": "output_lang 的别名"
+    },
+    "speed": {
+      "type": "number",
+      "default": 1.1
+    },
+    "target_lufs": {
+      "type": "number",
+      "default": -16
+    },
+    "true_peak": {
+      "type": "number",
+      "default": -1.5
+    },
+    "gap_seconds": {
+      "type": "number",
+      "default": 0.24
+    },
+    "sample_rate": {
+      "type": "integer",
+      "default": 24000
+    },
+    "tail_hold_seconds": {
+      "type": "number",
+      "default": 1.5
+    },
+    "concurrency": {
+      "type": "integer",
+      "default": 5
+    },
+    "out_dir": {
+      "type": "string"
+    },
+    "key_file": {
+      "type": "string",
+      "description": "可选；默认本机 dashscope key 路径"
+    }
+  },
+  "required": [
+    "out_dir",
+    "title"
+  ],
+  "anyOf": [
+    {
+      "required": [
+        "lines"
+      ]
+    },
+    {
+      "required": [
+        "script_path"
+      ]
+    }
+  ]
+}

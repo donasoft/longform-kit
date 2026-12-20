@@ -1,0 +1,13 @@
+{
+  "style_id": "lemmino-noir-dossier",
+  "title_zh": "极简暗黑悬案档案",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#101010",
+    "#EAE9E5",
+    "#C9CDD0",
+    "#D83D43",
+    "#98B7BA",
+    "#C7AD79"
+  ]
+}

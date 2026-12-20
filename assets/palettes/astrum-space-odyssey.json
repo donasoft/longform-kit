@@ -1,0 +1,14 @@
+{
+  "style_id": "astrum-space-odyssey",
+  "title_zh": "深空行星渲染与航天科普",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#04060A",
+    "#141C35",
+    "#404A57",
+    "#828377",
+    "#D5EEFD",
+    "#563A3C",
+    "#F5FCFD"
+  ]
+}

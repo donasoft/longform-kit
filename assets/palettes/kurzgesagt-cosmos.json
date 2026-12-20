@@ -1,0 +1,15 @@
+{
+  "style_id": "kurzgesagt-cosmos",
+  "title_zh": "高饱和扁平矢量科普",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#78EBF9",
+    "#56FFE8",
+    "#153E32",
+    "#3D1662",
+    "#FF5770",
+    "#ED278F",
+    "#FFD349",
+    "#F2FFFA"
+  ]
+}

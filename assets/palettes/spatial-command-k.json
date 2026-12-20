@@ -1,0 +1,12 @@
+{
+  "style_id": "spatial-command-k",
+  "title_zh": "快捷命令流光面板",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#F2EFE9",
+    "#DDD7CC",
+    "#18181B",
+    "#D97706",
+    "#2563EB"
+  ]
+}

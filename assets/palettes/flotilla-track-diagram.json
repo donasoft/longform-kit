@@ -1,0 +1,13 @@
+{
+  "style_id": "flotilla-track-diagram",
+  "title_zh": "舰队航迹作战图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#041524",
+    "#FFD21B",
+    "#33CFFA",
+    "#FAFBEE",
+    "#F76410",
+    "#56BC2C"
+  ]
+}

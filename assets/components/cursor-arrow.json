@@ -1,0 +1,17 @@
+{
+  "id": "cursor-arrow",
+  "title_zh": "白色箭头光标",
+  "js_path": "runtimes/desktop-stickman-studio/components/cursor-arrow.js",
+  "exports": [
+    {
+      "name": "arrow",
+      "signature": "arrow(x,y,a,s,ghost=false)",
+      "params": "位置、弧度、缩放"
+    }
+  ],
+  "style_id": "desktop-stickman-studio",
+  "runtime": "runtimes/desktop-stickman-studio",
+  "call_example": "LFK.arrow(/* see signature */)",
+  "code_path": "runtimes/desktop-stickman-studio/components/cursor-arrow.js",
+  "code_bytes": 1176
+}

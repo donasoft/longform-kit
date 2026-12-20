@@ -1,0 +1,15 @@
+{
+  "style_id": "coldfusion-empire",
+  "title_zh": "暗黑科技与商业纪实",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#07111E",
+    "#343438",
+    "#CDCDCE",
+    "#FEFEFE",
+    "#83BDD1",
+    "#FFC728",
+    "#C50035",
+    "#62330D"
+  ]
+}

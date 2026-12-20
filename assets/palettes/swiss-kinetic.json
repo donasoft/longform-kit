@@ -1,0 +1,12 @@
+{
+  "style_id": "swiss-kinetic",
+  "title_zh": "瑞士国际主义网格排印",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#F4F1EA",
+    "#0D0D0D",
+    "#FF3B00",
+    "#2563EB",
+    "#78716C"
+  ]
+}

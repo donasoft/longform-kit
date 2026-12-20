@@ -1,0 +1,15 @@
+{
+  "style_id": "polymatter-vector-econ",
+  "title_zh": "低饱和矢量经济图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#191F18",
+    "#F0F7EF",
+    "#13359D",
+    "#F9F4E8",
+    "#D56242",
+    "#64AEA5",
+    "#192D49",
+    "#64C66A"
+  ]
+}

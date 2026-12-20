@@ -1,0 +1,12 @@
+{
+  "style_id": "agent-swarm-orch",
+  "title_zh": "多智能体协同拓扑",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#0F1117",
+    "#1B1F2A",
+    "#F59E0B",
+    "#38BDF8",
+    "#F8FAFC"
+  ]
+}

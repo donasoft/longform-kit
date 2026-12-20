@@ -1,0 +1,15 @@
+{
+  "style_id": "dopamine-brain-spike",
+  "title_zh": "神经通路医学图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#000000",
+    "#081478",
+    "#244BFF",
+    "#FFF576",
+    "#48C474",
+    "#FFA36D",
+    "#81E6CA",
+    "#FFFFFF"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "style_id": "viral-retention-hook",
+  "title_zh": "黄金 3 秒完播钩子解剖",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FBF9F5",
+    "#EAE5DC",
+    "#E11D48",
+    "#2563EB",
+    "#14161C"
+  ]
+}

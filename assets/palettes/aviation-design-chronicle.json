@@ -1,0 +1,13 @@
+{
+  "style_id": "aviation-design-chronicle",
+  "title_zh": "电影级三维航空器纪实",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#141426",
+    "#144555",
+    "#77CEC7",
+    "#F6FBF3",
+    "#FFC662",
+    "#CD502B"
+  ]
+}

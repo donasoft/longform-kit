@@ -1,0 +1,15 @@
+{
+  "style_id": "eastory-frontline-map",
+  "title_zh": "动态战线与兵团推进地图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#736E5B",
+    "#B56548",
+    "#E9EDED",
+    "#557093",
+    "#D3675E",
+    "#E8B598",
+    "#742F28",
+    "#F3DF69"
+  ]
+}

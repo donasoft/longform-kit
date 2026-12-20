@@ -1,0 +1,15 @@
+{
+  "style_id": "oversimplified-history-stage",
+  "title_zh": "Q版卡通趣味历史地图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FAF0E7",
+    "#393536",
+    "#538B34",
+    "#5DAA2A",
+    "#646043",
+    "#3B51B7",
+    "#C31136",
+    "#BC682A"
+  ]
+}

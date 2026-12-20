@@ -1,0 +1,14 @@
+{
+  "style_id": "structural-load-sketch",
+  "title_zh": "建筑结构受力简图课堂",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#0B4067",
+    "#1C618D",
+    "#A6592E",
+    "#D3D6D8",
+    "#FF493C",
+    "#FFE451",
+    "#79F591"
+  ]
+}

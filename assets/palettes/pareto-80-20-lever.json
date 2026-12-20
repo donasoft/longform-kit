@@ -1,0 +1,12 @@
+{
+  "style_id": "pareto-80-20-lever",
+  "title_zh": "极简效率与杠杆图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#F8F8F8",
+    "#009ECC",
+    "#E9090B",
+    "#F5B638",
+    "#101013"
+  ]
+}

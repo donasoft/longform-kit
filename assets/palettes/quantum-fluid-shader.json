@@ -1,0 +1,12 @@
+{
+  "style_id": "quantum-fluid-shader",
+  "title_zh": "流光干涉场品牌视觉",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#0F1117",
+    "#1B1F2A",
+    "#38BDF8",
+    "#E2E8F0",
+    "#F59E0B"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "style_id": "domain-knowledge-poster",
+  "title_zh": "学科全景知识导图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FFBDA8",
+    "#A9D9EF",
+    "#DAADE2",
+    "#ACD488",
+    "#FFF6DD",
+    "#211B23"
+  ]
+}

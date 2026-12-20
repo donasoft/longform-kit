@@ -1,0 +1,13 @@
+{
+  "style_id": "hoog-3d-monolith",
+  "title_zh": "电影感三维建筑与工程科普",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#DEDBCD",
+    "#944347",
+    "#C98A37",
+    "#12181E",
+    "#1F2520",
+    "#F3F6F5"
+  ]
+}

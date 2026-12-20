@@ -1,0 +1,17 @@
+{
+  "style_id": "cgpgrey-stick-logic",
+  "title_zh": "极简黑白火柴人逻辑图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#050505",
+    "#D4D4D4",
+    "#B4B4B4",
+    "#393F49",
+    "#487EA4",
+    "#6C8F59",
+    "#183998",
+    "#C21223",
+    "#087458",
+    "#F9CE49"
+  ]
+}

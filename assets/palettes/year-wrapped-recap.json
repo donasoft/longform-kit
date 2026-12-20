@@ -1,0 +1,12 @@
+{
+  "style_id": "year-wrapped-recap",
+  "title_zh": "年度盘点几何画报",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#1E0038",
+    "#FF007F",
+    "#CCFF00",
+    "#00F5D4",
+    "#FF6D00"
+  ]
+}

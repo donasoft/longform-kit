@@ -1,0 +1,14 @@
+{
+  "style_id": "bazbattles-war-parchment",
+  "title_zh": "古地图兵推与纹章动画",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#681B20",
+    "#44151B",
+    "#485D5B",
+    "#181509",
+    "#375328",
+    "#C8B8A9",
+    "#FFFCD7"
+  ]
+}

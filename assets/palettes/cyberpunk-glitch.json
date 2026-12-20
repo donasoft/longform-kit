@@ -1,0 +1,12 @@
+{
+  "style_id": "cyberpunk-glitch",
+  "title_zh": "高反差工业故障界面",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#0F1117",
+    "#1B1F2A",
+    "#F43F5E",
+    "#22D3EE",
+    "#F8FAFC"
+  ]
+}

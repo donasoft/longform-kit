@@ -1,0 +1,14 @@
+{
+  "style_id": "heritage-architecture-walk",
+  "title_zh": "古迹建筑三维漫游",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#F0E3CB",
+    "#CBB494",
+    "#AA5032",
+    "#762F2B",
+    "#C99C51",
+    "#394638",
+    "#342924"
+  ]
+}

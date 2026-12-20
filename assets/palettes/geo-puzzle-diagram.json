@@ -1,0 +1,13 @@
+{
+  "style_id": "geo-puzzle-diagram",
+  "title_zh": "地理冷知识图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#E4CBA9",
+    "#4866A4",
+    "#548479",
+    "#FFDA16",
+    "#151419",
+    "#DA4328"
+  ]
+}

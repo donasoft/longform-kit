@@ -1,0 +1,13 @@
+{
+  "style_id": "wealth-scale-skyscraper",
+  "title_zh": "三维城市尺度对比",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#040710",
+    "#1467D3",
+    "#FFEA19",
+    "#FF2010",
+    "#FAFCFF",
+    "#E8A62C"
+  ]
+}

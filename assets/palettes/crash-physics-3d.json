@@ -1,0 +1,14 @@
+{
+  "style_id": "crash-physics-3d",
+  "title_zh": "三维车辆动力学与碰撞仿真演练",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#D8E233",
+    "#A8D3EA",
+    "#C4BDB7",
+    "#24272B",
+    "#5A181F",
+    "#FBF3B7",
+    "#A0E9CF"
+  ]
+}

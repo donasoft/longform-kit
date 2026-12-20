@@ -1,0 +1,14 @@
+{
+  "style_id": "sports-telestrator",
+  "title_zh": "赛场定格战术图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#2BCE7D",
+    "#128455",
+    "#FFDA59",
+    "#101827",
+    "#F5FF40",
+    "#ED3651",
+    "#FFFEF2"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "style_id": "ponzi-pyramid-collapse",
+  "title_zh": "三维庞氏金字塔崩塌",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#BC2026",
+    "#FFFFFF",
+    "#090909",
+    "#ED554C",
+    "#28A6D9",
+    "#AACA35",
+    "#FFD450",
+    "#D49B33"
+  ]
+}

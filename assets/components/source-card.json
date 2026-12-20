@@ -1,0 +1,17 @@
+{
+  "id": "source-card",
+  "title_zh": "来源卡片",
+  "js_path": "runtimes/desktop-stickman-studio/components/source-card.js",
+  "exports": [
+    {
+      "name": "sourceCard",
+      "signature": "sourceCard(cx,cy,w,h,k,kind,title,sub,col,ck)",
+      "params": "kind=post|doc；ck 勾选进度 0..1"
+    }
+  ],
+  "style_id": "desktop-stickman-studio",
+  "runtime": "runtimes/desktop-stickman-studio",
+  "call_example": "LFK.sourceCard(/* see signature */)",
+  "code_path": "runtimes/desktop-stickman-studio/components/source-card.js",
+  "code_bytes": 1532
+}

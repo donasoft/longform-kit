@@ -1,0 +1,37 @@
+{
+  "id": "layout-center",
+  "title_zh": "窗口内容居中排布",
+  "js_path": "runtimes/desktop-stickman-studio/components/layout-center.js",
+  "exports": [
+    {
+      "name": "windowContent",
+      "signature": "windowContent(w, h, pad?)",
+      "params": "窗口局部坐标下的内容区（标题栏 59px 以下）；pad={left,right,top,bottom} 可选内缩"
+    },
+    {
+      "name": "centerLayout",
+      "signature": "centerLayout(area, rows, opts?)",
+      "params": "rows=[{h?, gap?, items:[{w, h?, p}]}]；p 为 appear() 结果；opts={rowGap}。返回每行 {cy,h,visible,items:[{cx,cy,vis}]}，均为槽位中心"
+    },
+    {
+      "name": "centerRow",
+      "signature": "centerRow(area, items, gap?)",
+      "params": "单排：已出现的项作为一排在区域内水平、垂直居中"
+    },
+    {
+      "name": "centerColumn",
+      "signature": "centerColumn(area, items, gap?)",
+      "params": "单列：items=[{h, w?, p}]；已出现的项作为一列在区域内居中"
+    }
+  ],
+  "style_id": "desktop-stickman-studio",
+  "runtime": "runtimes/desktop-stickman-studio",
+  "call_example": "const area = windowContent(1680, 594); const row = centerRow(area, cards.map(cd => ({ w: 300, h: 320, p: cd.appear })), 80); // 用 row.items[i].cx, row.cy 画第 i 张",
+  "rules": [
+    "窗口内容区里，当前已经出现的一组元素，水平、垂直都要居中。",
+    "逐个出现时，已出现的这一组也要居中，不要按最终数量预留空位而把前面几项挤在一侧。",
+    "新元素出现时，旧元素随新元素的出现进度（appear 的 u）平滑挪到新位置，不做瞬间跳位。",
+    "不要先画出全部占位（如淡色空卡片）再逐张点亮，这会让已出现的卡挤在一侧。每一项的 p 传它自己的 appear 结果，不传 1。新卡等旧卡挪开后再淡入，避免重新排布过程中新旧卡互相压住。"
+  ],
+  "code_path": "runtimes/desktop-stickman-studio/components/layout-center.js"
+}

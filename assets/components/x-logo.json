@@ -1,0 +1,17 @@
+{
+  "id": "x-logo",
+  "title_zh": "X 标识",
+  "js_path": "runtimes/desktop-stickman-studio/components/x-logo.js",
+  "exports": [
+    {
+      "name": "xLogo",
+      "signature": "xLogo(x,y,sz,col)",
+      "params": "尺寸与颜色"
+    }
+  ],
+  "style_id": "desktop-stickman-studio",
+  "runtime": "runtimes/desktop-stickman-studio",
+  "call_example": "LFK.xLogo(/* see signature */)",
+  "code_path": "runtimes/desktop-stickman-studio/components/x-logo.js",
+  "code_bytes": 545
+}

@@ -1,0 +1,13 @@
+{
+  "style_id": "token-senate-diagram",
+  "title_zh": "棋子议政平面图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#94B2CD",
+    "#DAC169",
+    "#201D19",
+    "#EDE4CF",
+    "#366BA5",
+    "#C14D3E"
+  ]
+}

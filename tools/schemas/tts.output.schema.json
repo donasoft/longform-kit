@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TTSOutput",
+  "type": "object",
+  "properties": {
+    "ok": {
+      "type": "boolean"
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "line": {
+            "type": "integer"
+          },
+          "text": {
+            "type": "string"
+          },
+          "audio_path": {
+            "type": "string"
+          },
+          "start": {
+            "type": "number"
+          },
+          "end": {
+            "type": "number"
+          },
+          "dur": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "narration_path": {
+      "type": "string"
+    },
+    "final_mix_path": {
+      "type": "string"
+    },
+    "timeline_path": {
+      "type": "string"
+    },
+    "loudness": {
+      "type": "object",
+      "properties": {
+        "integrated_lufs": {
+          "type": "number"
+        },
+        "true_peak": {
+          "type": "number"
+        }
+      }
+    },
+    "pauses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "between_sentences",
+              "comma_inside",
+              "other"
+            ]
+          },
+          "line": {
+            "type": "integer"
+          },
+          "start": {
+            "type": "number"
+          },
+          "end": {
+            "type": "number"
+          },
+          "dur": {
+            "type": "number"
+          },
+          "ok": {
+            "type": "boolean"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "failures": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "narration_end": {
+      "type": "number"
+    },
+    "total": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "ok"
+  ]
+}

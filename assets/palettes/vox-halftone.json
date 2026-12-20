@@ -1,0 +1,21 @@
+{
+  "style_id": "vox-halftone",
+  "title_zh": "新闻地形图与荧光批注",
+  "source": "explainer-video style.json palette array",
+  "palette_list": ["#FFDB26", "#FFFDF7", "#131313", "#E9DBBE", "#8FB4B4", "#183953", "#231425"],
+  "palette": {
+    "bg": "#FFFDF7",
+    "paper": "#E9DBBE",
+    "ink": "#131313",
+    "accent": "#FFDB26",
+    "teal": "#8FB4B4",
+    "navy": "#183953",
+    "plum": "#231425",
+    "fg": "#131313",
+    "title_band": "#FFFDF7",
+    "subtitle_band": "#131313",
+    "card": "#FFFDF7",
+    "muted": "#6B7280",
+    "highlight": "#FFDB26"
+  }
+}

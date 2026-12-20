@@ -1,0 +1,42 @@
+{
+  "id": "desktop-bg",
+  "title_zh": "桌面背景与安全区",
+  "js_path": "runtimes/desktop-stickman-studio/components/desktop-bg.js",
+  "exports": [
+    {
+      "name": "desktop",
+      "signature": "desktop(t:number)",
+      "params": "t — 时间轴秒，驱动壁纸微动与浮尘"
+    },
+    {
+      "name": "bands",
+      "signature": "bands()",
+      "params": "绘制顶部标题带与底部字幕带暗角"
+    },
+    {
+      "name": "titles",
+      "signature": "titles(t, titleText)",
+      "params": "titleText — 顶部主标题"
+    },
+    {
+      "name": "subtitles",
+      "signature": "subtitles(t, subs)",
+      "params": "subs — [[start,end,text], ...]"
+    },
+    {
+      "name": "dock",
+      "signature": "dock(t)",
+      "params": "可选程序坞"
+    },
+    {
+      "name": "icon",
+      "signature": "icon(name,x,y,sz,col,fill?)",
+      "params": "name: folder|pen|code|spark|bolt|ring|..."
+    }
+  ],
+  "style_id": "desktop-stickman-studio",
+  "runtime": "runtimes/desktop-stickman-studio",
+  "call_example": "LFK.desktop(/* see signature */)",
+  "code_path": "runtimes/desktop-stickman-studio/components/desktop-bg.js",
+  "code_bytes": 6244
+}

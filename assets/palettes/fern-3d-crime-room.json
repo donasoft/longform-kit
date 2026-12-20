@@ -1,0 +1,13 @@
+{
+  "style_id": "fern-3d-crime-room",
+  "title_zh": "三维案件空间还原",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#0A1420",
+    "#90A4AF",
+    "#72E6FF",
+    "#FFAA42",
+    "#FF3752",
+    "#F4F4EC"
+  ]
+}

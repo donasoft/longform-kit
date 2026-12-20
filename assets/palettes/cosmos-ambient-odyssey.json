@@ -1,0 +1,13 @@
+{
+  "style_id": "cosmos-ambient-odyssey",
+  "title_zh": "氛围宇宙漫游片",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#02040C",
+    "#235796",
+    "#91DFFF",
+    "#856ACD",
+    "#FE948E",
+    "#FFF6E9"
+  ]
+}

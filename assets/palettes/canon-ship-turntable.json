@@ -1,0 +1,12 @@
+{
+  "style_id": "canon-ship-turntable",
+  "title_zh": "影视舰船美学转台拆解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#101722",
+    "#718499",
+    "#D5D2BF",
+    "#EB4828",
+    "#FFC256"
+  ]
+}

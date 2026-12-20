@@ -1,0 +1,15 @@
+{
+  "style_id": "epichistory-3d-campaign",
+  "title_zh": "戏剧化三维历史战役",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#DCECF4",
+    "#535660",
+    "#420F45",
+    "#661D26",
+    "#D7AB64",
+    "#1A303C",
+    "#457267",
+    "#F6EEE2"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "style_id": "aviation-blackbox-radar",
+  "title_zh": "航班雷达与黑匣子复盘",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#15376E",
+    "#91C0EA",
+    "#FF3436",
+    "#FFFCF2",
+    "#061823",
+    "#65F3BA",
+    "#FFB655"
+  ]
+}

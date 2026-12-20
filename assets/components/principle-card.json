@@ -1,0 +1,17 @@
+{
+  "id": "principle-card",
+  "title_zh": "原则卡片",
+  "js_path": "runtimes/desktop-stickman-studio/components/principle-card.js",
+  "exports": [
+    {
+      "name": "principleCard",
+      "signature": "principleCard(x,y,w,h,opts)",
+      "params": "opts.title/color/n/icon/active/body"
+    }
+  ],
+  "style_id": "desktop-stickman-studio",
+  "runtime": "runtimes/desktop-stickman-studio",
+  "call_example": "LFK.principleCard(/* see signature */)",
+  "code_path": "runtimes/desktop-stickman-studio/components/principle-card.js",
+  "code_bytes": 1421
+}

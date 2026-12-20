@@ -1,0 +1,12 @@
+{
+  "style_id": "cli-terminal-launch",
+  "title_zh": "毛玻璃终端工具演示",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#F2EFE9",
+    "#D4D4D8",
+    "#18181B",
+    "#EA580C",
+    "#059669"
+  ]
+}

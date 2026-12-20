@@ -1,0 +1,13 @@
+{
+  "style_id": "kinetic-data-poster",
+  "title_zh": "动能数据海报",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#211E36",
+    "#FFCF49",
+    "#F9F7EF",
+    "#EA2643",
+    "#829BCD",
+    "#100F19"
+  ]
+}

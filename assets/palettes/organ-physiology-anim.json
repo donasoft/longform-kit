@@ -1,0 +1,16 @@
+{
+  "style_id": "organ-physiology-anim",
+  "title_zh": "清晰解剖结构与生理过程演示",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FFFFFF",
+    "#0D0306",
+    "#AA060D",
+    "#D9B078",
+    "#101010",
+    "#213EB2",
+    "#FEAA9C",
+    "#783B91",
+    "#4D767A"
+  ]
+}

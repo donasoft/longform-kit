@@ -1,0 +1,13 @@
+{
+  "style_id": "system-arch-iso",
+  "title_zh": "等距云原生架构图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FFFFFF",
+    "#050505",
+    "#71E1BE",
+    "#80CBFF",
+    "#EED48B",
+    "#DC362E"
+  ]
+}

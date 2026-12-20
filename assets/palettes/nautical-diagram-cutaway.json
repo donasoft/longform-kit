@@ -1,0 +1,14 @@
+{
+  "style_id": "nautical-diagram-cutaway",
+  "title_zh": "航海工程矢量剖视图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#04224A",
+    "#007ACE",
+    "#67E5FF",
+    "#F6FBFF",
+    "#FF9827",
+    "#FF303A",
+    "#B5FF32"
+  ]
+}

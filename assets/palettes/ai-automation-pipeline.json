@@ -1,0 +1,12 @@
+{
+  "style_id": "ai-automation-pipeline",
+  "title_zh": "全自动 AI 工作流引擎",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#F2EFE9",
+    "#D4AF37",
+    "#2563EB",
+    "#18181B",
+    "#DDD7CC"
+  ]
+}

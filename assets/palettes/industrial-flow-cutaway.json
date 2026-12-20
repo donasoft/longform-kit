@@ -1,0 +1,12 @@
+{
+  "style_id": "industrial-flow-cutaway",
+  "title_zh": "工业流程剖视动画",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#030608",
+    "#94DFE9",
+    "#D7DFE6",
+    "#FF941B",
+    "#FFF126"
+  ]
+}

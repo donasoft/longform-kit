@@ -1,0 +1,12 @@
+{
+  "style_id": "receipt-expose-scroll",
+  "title_zh": "长账单逐项暴击揭秘",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#211D22",
+    "#FF5C68",
+    "#EABB84",
+    "#FFF0CE",
+    "#75696C"
+  ]
+}

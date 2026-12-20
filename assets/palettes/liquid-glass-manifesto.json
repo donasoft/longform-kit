@@ -1,0 +1,12 @@
+{
+  "style_id": "liquid-glass-manifesto",
+  "title_zh": "液态毛玻璃与衬线宣言",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FBF9F5",
+    "#14161C",
+    "#E11D48",
+    "#93C5FD",
+    "#5A5E6B"
+  ]
+}

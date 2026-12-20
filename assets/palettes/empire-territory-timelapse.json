@@ -1,0 +1,13 @@
+{
+  "style_id": "empire-territory-timelapse",
+  "title_zh": "商业版图扩张延时地图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#070707",
+    "#FF8A00",
+    "#FFFFFF",
+    "#FFEA19",
+    "#C99865",
+    "#176575"
+  ]
+}

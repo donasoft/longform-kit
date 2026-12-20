@@ -1,0 +1,13 @@
+{
+  "style_id": "bio-cellular-micro",
+  "title_zh": "三维医学解剖与细胞剖面",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#CDE7FA",
+    "#9F4225",
+    "#F2ACA3",
+    "#EBC184",
+    "#922E48",
+    "#414990"
+  ]
+}

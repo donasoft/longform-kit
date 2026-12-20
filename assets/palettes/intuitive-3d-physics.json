@@ -1,0 +1,13 @@
+{
+  "style_id": "intuitive-3d-physics",
+  "title_zh": "直观三维物理演示",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#000000",
+    "#FFCA22",
+    "#FF1018",
+    "#173DFF",
+    "#28ED42",
+    "#75E5FF"
+  ]
+}

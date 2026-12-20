@@ -1,0 +1,14 @@
+{
+  "style_id": "branch-hardware-3d",
+  "title_zh": "三维芯片与硬件剖视",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#1E1E1E",
+    "#BEBFBA",
+    "#58615E",
+    "#AAA9A3",
+    "#C77B4E",
+    "#FBEC65",
+    "#30D7F4"
+  ]
+}

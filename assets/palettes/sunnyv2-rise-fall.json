@@ -1,0 +1,12 @@
+{
+  "style_id": "sunnyv2-rise-fall",
+  "title_zh": "博主兴衰与数据纪实",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#000000",
+    "#FFFFFF",
+    "#CC0714",
+    "#F8BE58",
+    "#E9A28A"
+  ]
+}

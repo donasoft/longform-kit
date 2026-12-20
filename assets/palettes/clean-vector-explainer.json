@@ -1,0 +1,13 @@
+{
+  "style_id": "clean-vector-explainer",
+  "title_zh": "极简矢量视觉科普",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#B9E6F7",
+    "#162A45",
+    "#FF7848",
+    "#3677F6",
+    "#16B994",
+    "#FFF8E6"
+  ]
+}

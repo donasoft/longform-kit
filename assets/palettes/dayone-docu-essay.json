@@ -1,0 +1,14 @@
+{
+  "style_id": "dayone-docu-essay",
+  "title_zh": "冷灰线条与单点猩红视觉随笔",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#0C0C0C",
+    "#040404",
+    "#2B2C3E",
+    "#646470",
+    "#DFDECD",
+    "#EEE9D5",
+    "#CF2D32"
+  ]
+}

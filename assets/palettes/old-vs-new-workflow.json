@@ -1,0 +1,12 @@
+{
+  "style_id": "old-vs-new-workflow",
+  "title_zh": "传统与 AI 效率分屏对比",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#F2EFE9",
+    "#DDD7CC",
+    "#DC2626",
+    "#2563EB",
+    "#18181B"
+  ]
+}

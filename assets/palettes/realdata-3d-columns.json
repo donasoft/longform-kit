@@ -1,0 +1,15 @@
+{
+  "style_id": "realdata-3d-columns",
+  "title_zh": "三维地标高度排队对比",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#DDF9FA",
+    "#899FB2",
+    "#384F77",
+    "#10151D",
+    "#FFFFFF",
+    "#F9D525",
+    "#DD8D32",
+    "#68A997"
+  ]
+}

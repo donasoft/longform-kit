@@ -1,0 +1,12 @@
+{
+  "style_id": "billion-dark-cinema",
+  "title_zh": "暗黑极简财富视觉随笔",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#08090B",
+    "#222329",
+    "#895024",
+    "#E7B665",
+    "#FFF3D9"
+  ]
+}

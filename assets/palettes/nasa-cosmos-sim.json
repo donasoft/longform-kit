@@ -1,0 +1,15 @@
+{
+  "style_id": "nasa-cosmos-sim",
+  "title_zh": "科学级天体与轨道三维仿真",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#060606",
+    "#1B1C30",
+    "#80604E",
+    "#9991B8",
+    "#E1D6E7",
+    "#F67720",
+    "#F9D972",
+    "#FDF8B1"
+  ]
+}

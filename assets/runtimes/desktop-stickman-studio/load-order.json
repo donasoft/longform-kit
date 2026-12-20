@@ -1,0 +1,14 @@
+[
+  "core.js",
+  "components/desktop-bg.js",
+  "components/window-shell.js",
+  "components/layout-center.js",
+  "components/stickman.js",
+  "components/potato-avatar.js",
+  "components/cursor-arrow.js",
+  "components/x-logo.js",
+  "components/check-badge.js",
+  "components/sticky-note.js",
+  "components/source-card.js",
+  "components/principle-card.js"
+]

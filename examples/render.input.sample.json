@@ -1,0 +1,13 @@
+{
+  "scene_dir": "/path/to/opening-pilot/src",
+  "timeline_path": "/path/to/opening-pilot/timeline.json",
+  "audio_path": "/path/to/opening-pilot/audio/final_mix.wav",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "chapter_kind": "opening",
+  "title": "土豆姐（Lauren Tan / @poteto）编程提示词整理",
+  "tail_hold_seconds": 1.5,
+  "out_path": "/path/to/opening-pilot/potato-opening-kit-pilot.mp4",
+  "review_dir": "/path/to/opening-pilot/review"
+}

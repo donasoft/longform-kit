@@ -1,0 +1,13 @@
+{
+  "style_id": "machine-cutaway-3d",
+  "title_zh": "三维机械剖视拆解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#090A0C",
+    "#F4B633",
+    "#C6CDD2",
+    "#40C363",
+    "#169BFF",
+    "#FF5627"
+  ]
+}

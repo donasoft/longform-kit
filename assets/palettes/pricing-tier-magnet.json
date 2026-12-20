@@ -1,0 +1,12 @@
+{
+  "style_id": "pricing-tier-magnet",
+  "title_zh": "高转化定价页聚光灯演示",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FBF9F5",
+    "#EAE5DC",
+    "#2563EB",
+    "#D4AF37",
+    "#14161C"
+  ]
+}

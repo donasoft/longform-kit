@@ -1,0 +1,13 @@
+{
+  "style_id": "macro-cycle-clock",
+  "title_zh": "宏观经济齿轮传动图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#030921",
+    "#FBF8EE",
+    "#D7BD83",
+    "#9D6230",
+    "#B35132",
+    "#274263"
+  ]
+}

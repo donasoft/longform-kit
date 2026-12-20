@@ -1,0 +1,14 @@
+{
+  "style_id": "kento-bento-blueprint",
+  "title_zh": "纸艺卡通案件故事板",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#18171F",
+    "#EEB474",
+    "#38452B",
+    "#476C96",
+    "#4E2B4B",
+    "#FAF3ED",
+    "#B53031"
+  ]
+}

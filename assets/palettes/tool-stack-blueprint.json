@@ -1,0 +1,12 @@
+{
+  "style_id": "tool-stack-blueprint",
+  "title_zh": "一人团队黄金工具栈蓝图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#0B1832",
+    "#7DE7FF",
+    "#C8FF7A",
+    "#EFF7FC",
+    "#AC9FFF"
+  ]
+}

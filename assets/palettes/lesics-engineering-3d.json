@@ -1,0 +1,16 @@
+{
+  "style_id": "lesics-engineering-3d",
+  "title_zh": "高精密三维电机与物理拆解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#F2F2F2",
+    "#9E9E9E",
+    "#29292C",
+    "#BFC1C3",
+    "#CB733B",
+    "#00F2FA",
+    "#F4AC19",
+    "#00C848",
+    "#FFED16"
+  ]
+}

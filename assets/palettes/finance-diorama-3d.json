@@ -1,0 +1,14 @@
+{
+  "style_id": "finance-diorama-3d",
+  "title_zh": "财经历史立体微缩场景与股市叙事",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#19191F",
+    "#1C2335",
+    "#614136",
+    "#AB7954",
+    "#F9F2D9",
+    "#45635D",
+    "#C95356"
+  ]
+}

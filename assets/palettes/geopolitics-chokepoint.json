@@ -1,0 +1,13 @@
+{
+  "style_id": "geopolitics-chokepoint",
+  "title_zh": "三维地缘地图与航道",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#0B2531",
+    "#DBC39A",
+    "#F4EBD4",
+    "#FFDA36",
+    "#71E9ED",
+    "#FF4A32"
+  ]
+}

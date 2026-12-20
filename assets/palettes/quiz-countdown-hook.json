@@ -1,0 +1,12 @@
+{
+  "style_id": "quiz-countdown-hook",
+  "title_zh": "5 秒倒计时互动竞猜短片",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FBF9F5",
+    "#EAE5DC",
+    "#2563EB",
+    "#D97706",
+    "#14161C"
+  ]
+}

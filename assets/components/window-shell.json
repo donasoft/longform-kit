@@ -1,0 +1,22 @@
+{
+  "id": "window-shell",
+  "title_zh": "窗口外壳",
+  "js_path": "runtimes/desktop-stickman-studio/components/window-shell.js",
+  "exports": [
+    {
+      "name": "shell",
+      "signature": "shell(w,h,dark)",
+      "params": "dark=true 深色标题栏"
+    },
+    {
+      "name": "windowAt",
+      "signature": "windowAt(x,y,w,h,dark,title,iconName,iconColor,draw,k?)",
+      "params": "draw 为内容回调；k={a,s,dy} 过渡"
+    }
+  ],
+  "style_id": "desktop-stickman-studio",
+  "runtime": "runtimes/desktop-stickman-studio",
+  "call_example": "LFK.shell(/* see signature */)",
+  "code_path": "runtimes/desktop-stickman-studio/components/window-shell.js",
+  "code_bytes": 1529
+}

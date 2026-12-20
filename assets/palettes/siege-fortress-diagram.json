@@ -1,0 +1,12 @@
+{
+  "style_id": "siege-fortress-diagram",
+  "title_zh": "要塞攻城剖面图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#209FE4",
+    "#699342",
+    "#F5E3BD",
+    "#91232B",
+    "#201A1C"
+  ]
+}

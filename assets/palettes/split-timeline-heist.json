@@ -1,0 +1,14 @@
+{
+  "style_id": "split-timeline-heist",
+  "title_zh": "双线同步逃脱复盘",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#C5B8A4",
+    "#F5EBD6",
+    "#17232B",
+    "#EAB565",
+    "#FF560B",
+    "#F32809",
+    "#FFFFFF"
+  ]
+}

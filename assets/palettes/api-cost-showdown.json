@@ -1,0 +1,12 @@
+{
+  "style_id": "api-cost-showdown",
+  "title_zh": "付费订阅与开源成本对比",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FBF9F5",
+    "#EAE5DC",
+    "#18181B",
+    "#0284C7",
+    "#E11D48"
+  ]
+}

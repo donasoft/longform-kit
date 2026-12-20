@@ -1,0 +1,15 @@
+{
+  "lines": [
+    "Same sushi spot, same camera.",
+    "One storytelling change took it from a few hundred views to 1.8 million.",
+    "The twist: people don't share your video because they like you."
+  ],
+  "title": "The Psychology Behind Addictive Storytelling",
+  "out_dir": "/tmp/tts-out-en",
+  "voice": "Ethan",
+  "output_lang": "en",
+  "speed": 1.08,
+  "target_lufs": -16,
+  "gap_seconds": 0.24,
+  "tail_hold_seconds": 1.5
+}

@@ -1,0 +1,13 @@
+{
+  "style_id": "nation-animated-chronicle",
+  "title_zh": "国家动画编年史",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#A32140",
+    "#E6B15B",
+    "#36567B",
+    "#428575",
+    "#EED4A1",
+    "#20151E"
+  ]
+}

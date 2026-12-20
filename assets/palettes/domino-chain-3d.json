@@ -1,0 +1,13 @@
+{
+  "style_id": "domino-chain-3d",
+  "title_zh": "三维多米诺复利连锁",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#D9DEDA",
+    "#596976",
+    "#EFD9AC",
+    "#908547",
+    "#91BEED",
+    "#22282D"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "style_id": "before-after-ux-slider",
+  "title_zh": "改版前后滑动对比",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FBF9F5",
+    "#EAE5DC",
+    "#2563EB",
+    "#94A3B8",
+    "#14161C"
+  ]
+}

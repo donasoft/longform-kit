@@ -1,0 +1,17 @@
+{
+  "id": "check-badge",
+  "title_zh": "绿色勾选徽章",
+  "js_path": "runtimes/desktop-stickman-studio/components/check-badge.js",
+  "exports": [
+    {
+      "name": "checkBadge",
+      "signature": "checkBadge(x,y,r,u)",
+      "params": "u 出现进度 0..1"
+    }
+  ],
+  "style_id": "desktop-stickman-studio",
+  "runtime": "runtimes/desktop-stickman-studio",
+  "call_example": "LFK.checkBadge(/* see signature */)",
+  "code_path": "runtimes/desktop-stickman-studio/components/check-badge.js",
+  "code_bytes": 661
+}

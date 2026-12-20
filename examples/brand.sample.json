@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "示例创作者",
+  "handle": "@your_handle",
+  "tagline": "一句话介绍你是谁、做什么",
+  "cta": "下一篇想看什么？评论区告诉我 · @your_handle",
+  "avatar_path": "./avatar.jpg",
+  "intro_badge": {
+    "enabled": true,
+    "position": "top-right"
+  },
+  "outro_card": {
+    "enabled": true,
+    "duration_seconds": 4.0
+  }
+}

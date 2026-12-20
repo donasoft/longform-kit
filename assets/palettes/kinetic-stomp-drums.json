@@ -1,0 +1,12 @@
+{
+  "style_id": "kinetic-stomp-drums",
+  "title_zh": "节奏撞色满版字卡",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#BEF264",
+    "#09090B",
+    "#2563EB",
+    "#FB7185",
+    "#FFFFFF"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "style_id": "stick-qa-history",
+  "title_zh": "火柴人一问一答史",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#507B9D",
+    "#0B2B51",
+    "#FFFCF1",
+    "#D63245",
+    "#F9C34D",
+    "#17171D"
+  ]
+}

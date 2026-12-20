@@ -1,0 +1,12 @@
+{
+  "style_id": "quote-highlighter-reel",
+  "title_zh": "精装金句荧光笔划线短片",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#372E2B",
+    "#D79A35",
+    "#438E73",
+    "#FAEBCB",
+    "#382B22"
+  ]
+}

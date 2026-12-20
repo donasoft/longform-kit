@@ -1,0 +1,13 @@
+{
+  "style_id": "speculative-ship-systems",
+  "title_zh": "科幻舰体系统剖视",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#FFCC00",
+    "#0A0B0D",
+    "#F9E3C7",
+    "#DA2139",
+    "#71E8FF",
+    "#F4F6F8"
+  ]
+}

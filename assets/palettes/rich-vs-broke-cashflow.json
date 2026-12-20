@@ -1,0 +1,14 @@
+{
+  "style_id": "rich-vs-broke-cashflow",
+  "title_zh": "双路径现金流图解",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#60275F",
+    "#FFD51B",
+    "#FFFFFF",
+    "#504B92",
+    "#EB1764",
+    "#14345A",
+    "#27D699"
+  ]
+}

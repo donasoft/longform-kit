@@ -1,0 +1,12 @@
+{
+  "style_id": "magnates-corkboard",
+  "title_zh": "调查档案软木板",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#171213",
+    "#855736",
+    "#E7AC51",
+    "#F32238",
+    "#FFF4DC"
+  ]
+}

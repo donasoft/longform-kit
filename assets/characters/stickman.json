@@ -1,0 +1,27 @@
+{
+  "id": "stickman",
+  "title_zh": "桌面火柴人",
+  "js_path": "runtimes/desktop-stickman-studio/components/stickman.js",
+  "exports": [
+    {
+      "name": "poseAt",
+      "signature": "poseAt(x,g,h,lean,nod,lw,rw,lf,rf)",
+      "params": "骨盆x、地面y、髋高、倾角、点头、左右腕相对肩、左右脚相对x"
+    },
+    {
+      "name": "drawStick",
+      "signature": "drawStick(t,pose,dir,opt?)",
+      "params": "dir=±1；opt.scale/notice/gust/pencil"
+    },
+    {
+      "name": "mixPose",
+      "signature": "mixPose(a,b,u)",
+      "params": "姿态插值"
+    }
+  ],
+  "style_id": "desktop-stickman-studio",
+  "runtime": "runtimes/desktop-stickman-studio",
+  "call_example": "LFK.poseAt(/* see signature */)",
+  "code_path": "runtimes/desktop-stickman-studio/components/stickman.js",
+  "code_bytes": 2308
+}

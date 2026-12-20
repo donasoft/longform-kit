@@ -1,0 +1,14 @@
+{
+  "style_id": "spotlight-map-flyover",
+  "title_zh": "聚光灯暗黑地缘故事地图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#061827",
+    "#137384",
+    "#55DDD3",
+    "#FFC134",
+    "#FA4939",
+    "#FFFDF6",
+    "#050506"
+  ]
+}

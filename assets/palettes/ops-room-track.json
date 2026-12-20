@@ -1,0 +1,14 @@
+{
+  "style_id": "ops-room-track",
+  "title_zh": "战术海空单位航迹推演",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#071C29",
+    "#226065",
+    "#81905A",
+    "#64DBFF",
+    "#FF6552",
+    "#FFCF78",
+    "#FFF9E9"
+  ]
+}

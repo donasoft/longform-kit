@@ -1,0 +1,12 @@
+{
+  "style_id": "product-hunt-teaser",
+  "title_zh": "产品首发路演短片",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#F2EFE9",
+    "#DDD7CC",
+    "#EA580C",
+    "#D4AF37",
+    "#18181B"
+  ]
+}

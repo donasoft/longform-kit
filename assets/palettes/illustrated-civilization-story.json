@@ -1,0 +1,16 @@
+{
+  "style_id": "illustrated-civilization-story",
+  "title_zh": "深色网格手绘历史插画",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#232726",
+    "#242328",
+    "#DCDCDC",
+    "#171219",
+    "#F3C441",
+    "#E6C68B",
+    "#BD2A3A",
+    "#27728B",
+    "#614B78"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "style_id": "cellular-bio-3d",
+  "title_zh": "微距三维细胞与分子生命世界",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#4F0A1E",
+    "#E7C1C3",
+    "#032B34",
+    "#176864",
+    "#95C9C2",
+    "#C8ECF4",
+    "#29424E",
+    "#628997",
+    "#183643"
+  ]
+}

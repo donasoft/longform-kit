@@ -1,0 +1,15 @@
+{
+  "style_id": "blackhole-glsl",
+  "title_zh": "黑洞引力透镜着色器",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#090519",
+    "#56245E",
+    "#FF5321",
+    "#FFBF52",
+    "#3865FC",
+    "#8EEBFF",
+    "#FFFDEB",
+    "#FF1015"
+  ]
+}

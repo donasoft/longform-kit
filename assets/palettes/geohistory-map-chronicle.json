@@ -1,0 +1,13 @@
+{
+  "style_id": "geohistory-map-chronicle",
+  "title_zh": "平面历史版图演变图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#1585AB",
+    "#F2F2F2",
+    "#F55464",
+    "#8EA2F9",
+    "#F690F6",
+    "#FFDE14"
+  ]
+}

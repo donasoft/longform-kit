@@ -1,0 +1,33 @@
+{
+  "style_id": "desktop-stickman-studio",
+  "title_zh": "桌面交互火柴人动画",
+  "source": "explainer-video styles/desktop-stickman-studio/style.json (+ v3 safe-area conventions)",
+  "palette": {
+    "bg": "#191732",
+    "accent": "#FF5724",
+    "accent2": "#FFBD54",
+    "cyan": "#10E6DC",
+    "blue": "#346CFA",
+    "fg": "#F8F5FF",
+    "title_band": "#0F0C30",
+    "subtitle_band": "#09072B",
+    "window_light": "#EBEDFC",
+    "window_dark": "#17172E",
+    "text_dark": "#2B2F55",
+    "text_muted": "#8A90B5"
+  },
+  "material": {
+    "line_weight": "medium-bold vector",
+    "corner_radius": "18–30px soft rounds",
+    "shadow": "soft purple-black drop shadows",
+    "flat_or_3d": "flat vector with light shading",
+    "stickman": "two-bone limbs, black stroke",
+    "cursor": "white arrow with blue underside"
+  },
+  "typography": {
+    "sans": "\"Noto Sans CJK SC\",\"Noto Sans SC\",sans-serif",
+    "title_px_landscape": 64,
+    "subtitle_px_landscape": 78,
+    "subtitle_side_margin_px": 110
+  }
+}

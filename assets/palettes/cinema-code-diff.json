@@ -1,0 +1,12 @@
+{
+  "style_id": "cinema-code-diff",
+  "title_zh": "代码重构与性能火焰图",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#F2EFE9",
+    "#DDD7CC",
+    "#DC2626",
+    "#059669",
+    "#18181B"
+  ]
+}

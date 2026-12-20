@@ -1,0 +1,13 @@
+{
+  "style_id": "anatomy-orbit-tutorial",
+  "title_zh": "三维解剖环绕教程",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#343C46",
+    "#B6C3D8",
+    "#F2E4CB",
+    "#AC3929",
+    "#FFDA43",
+    "#206E6B"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "style_id": "ancient-athens-3d",
+  "title_zh": "古典神庙纯三维重建漫游",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#EEF2F5",
+    "#C4DBF2",
+    "#9094C0",
+    "#9D8F75",
+    "#312429",
+    "#3E2512",
+    "#483B46"
+  ]
+}

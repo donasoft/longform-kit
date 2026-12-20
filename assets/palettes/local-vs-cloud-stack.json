@@ -1,0 +1,12 @@
+{
+  "style_id": "local-vs-cloud-stack",
+  "title_zh": "云端与本地私有算力对比",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#F2EFE9",
+    "#DDD7CC",
+    "#18181B",
+    "#059669",
+    "#DC2626"
+  ]
+}

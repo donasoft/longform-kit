@@ -1,0 +1,2257 @@
+{
+  "version": 1,
+  "generated": "2026-12-19",
+  "notes": "132 styles registered. desktop-stickman-studio has callable JS runtime components.",
+  "styles": [
+    {
+      "id": "3d-globe-network",
+      "title_zh": "三维全球网络与光缆",
+      "title_en": "3D Subsea & Orbital Network",
+      "palette_path": "palettes/3d-globe-network.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#142235",
+        "#344A61",
+        "#ECF2F6",
+        "#1761AB",
+        "#65CEDD",
+        "#FFAD52"
+      ]
+    },
+    {
+      "id": "agent-swarm-orch",
+      "title_zh": "多智能体协同拓扑",
+      "title_en": "Multi-Agent Topology",
+      "palette_path": "palettes/agent-swarm-orch.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#0F1117",
+        "#1B1F2A",
+        "#F59E0B",
+        "#38BDF8",
+        "#F8FAFC"
+      ]
+    },
+    {
+      "id": "ai-automation-pipeline",
+      "title_zh": "全自动 AI 工作流引擎",
+      "title_en": "Autonomous Content & Lead Pipeline",
+      "palette_path": "palettes/ai-automation-pipeline.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F2EFE9",
+        "#D4AF37",
+        "#2563EB",
+        "#18181B",
+        "#DDD7CC"
+      ]
+    },
+    {
+      "id": "ai-risk-creature-fable",
+      "title_zh": "卡通寓言与思想实验动画",
+      "title_en": "Illustrated Thought-Experiment Fable",
+      "palette_path": "palettes/ai-risk-creature-fable.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#0D0A12",
+        "#FA202C",
+        "#741526",
+        "#FFF0CB",
+        "#FFC34D",
+        "#599F95"
+      ]
+    },
+    {
+      "id": "algorithm-manim-canvas",
+      "title_zh": "算法路径可视化画布",
+      "title_en": "Animated Algorithm Visualizer",
+      "palette_path": "palettes/algorithm-manim-canvas.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#100D25",
+        "#361080",
+        "#7B32E3",
+        "#D9C6FF",
+        "#A7C5FF",
+        "#FFF568",
+        "#FFFBFF"
+      ]
+    },
+    {
+      "id": "amerra-medical-3d",
+      "title_zh": "三维医疗器官与药理剖视",
+      "title_en": "Clinical 3D Tissue Cutaway",
+      "palette_path": "palettes/amerra-medical-3d.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#E4FFF6",
+        "#81C8B8",
+        "#204C3D",
+        "#FDD0C5",
+        "#FBD4DA",
+        "#FBEF56",
+        "#A7364F",
+        "#502628",
+        "#BBDFE6",
+        "#745F5E"
+      ]
+    },
+    {
+      "id": "anatomy-orbit-tutorial",
+      "title_zh": "三维解剖环绕教程",
+      "title_en": "3D Anatomy Orbit Tutorial",
+      "palette_path": "palettes/anatomy-orbit-tutorial.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#343C46",
+        "#B6C3D8",
+        "#F2E4CB",
+        "#AC3929",
+        "#FFDA43",
+        "#206E6B"
+      ]
+    },
+    {
+      "id": "ancient-athens-3d",
+      "title_zh": "古典神庙纯三维重建漫游",
+      "title_en": "3D Classical Temple Reconstruction",
+      "palette_path": "palettes/ancient-athens-3d.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#EEF2F5",
+        "#C4DBF2",
+        "#9094C0",
+        "#9D8F75",
+        "#312429",
+        "#3E2512",
+        "#483B46"
+      ]
+    },
+    {
+      "id": "ancient-civ-mapboard",
+      "title_zh": "上古文明地图板",
+      "title_en": "Ancient Civilization Mapboard",
+      "palette_path": "palettes/ancient-civ-mapboard.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FCF8EE",
+        "#211711",
+        "#E61710",
+        "#E4BD78",
+        "#87B9BB",
+        "#203D62"
+      ]
+    },
+    {
+      "id": "api-cost-showdown",
+      "title_zh": "付费订阅与开源成本对比",
+      "title_en": "SaaS vs. Open-Source Cost Breakdown",
+      "palette_path": "palettes/api-cost-showdown.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FBF9F5",
+        "#EAE5DC",
+        "#18181B",
+        "#0284C7",
+        "#E11D48"
+      ]
+    },
+    {
+      "id": "astrum-space-odyssey",
+      "title_zh": "深空行星渲染与航天科普",
+      "title_en": "Deep Space Planetary Flyby",
+      "palette_path": "palettes/astrum-space-odyssey.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#04060A",
+        "#141C35",
+        "#404A57",
+        "#828377",
+        "#D5EEFD",
+        "#563A3C",
+        "#F5FCFD"
+      ]
+    },
+    {
+      "id": "aviation-blackbox-radar",
+      "title_zh": "航班雷达与黑匣子复盘",
+      "title_en": "Flight Radar & Black-Box Timeline",
+      "palette_path": "palettes/aviation-blackbox-radar.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#15376E",
+        "#91C0EA",
+        "#FF3436",
+        "#FFFCF2",
+        "#061823",
+        "#65F3BA",
+        "#FFB655"
+      ]
+    },
+    {
+      "id": "aviation-design-chronicle",
+      "title_zh": "电影级三维航空器纪实",
+      "title_en": "Cinematic 3D Aviation Cutaway",
+      "palette_path": "palettes/aviation-design-chronicle.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#141426",
+        "#144555",
+        "#77CEC7",
+        "#F6FBF3",
+        "#FFC662",
+        "#CD502B"
+      ]
+    },
+    {
+      "id": "battle-map-tactics",
+      "title_zh": "立体战役推演地图",
+      "title_en": "Tactical Battle Maps",
+      "palette_path": "palettes/battle-map-tactics.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#E5CB99",
+        "#9F192C",
+        "#184C98",
+        "#F5C765",
+        "#FFF4D7",
+        "#488F91",
+        "#312016"
+      ]
+    },
+    {
+      "id": "bazbattles-war-parchment",
+      "title_zh": "古地图兵推与纹章动画",
+      "title_en": "Parchment Heraldry Battle Map",
+      "palette_path": "palettes/bazbattles-war-parchment.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#681B20",
+        "#44151B",
+        "#485D5B",
+        "#181509",
+        "#375328",
+        "#C8B8A9",
+        "#FFFCD7"
+      ]
+    },
+    {
+      "id": "before-after-ux-slider",
+      "title_zh": "改版前后滑动对比",
+      "title_en": "Before & After Split Wipe",
+      "palette_path": "palettes/before-after-ux-slider.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FBF9F5",
+        "#EAE5DC",
+        "#2563EB",
+        "#94A3B8",
+        "#14161C"
+      ]
+    },
+    {
+      "id": "bento-keynote",
+      "title_zh": "发布会级 Bento 矩阵",
+      "title_en": "Keynote Bento Grid",
+      "palette_path": "palettes/bento-keynote.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FBF9F5",
+        "#E5E0D5",
+        "#18181B",
+        "#D4AF37",
+        "#2563EB"
+      ]
+    },
+    {
+      "id": "billion-dark-cinema",
+      "title_zh": "暗黑极简财富视觉随笔",
+      "title_en": "Dark Minimalist Wealth Essay",
+      "palette_path": "palettes/billion-dark-cinema.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#08090B",
+        "#222329",
+        "#895024",
+        "#E7B665",
+        "#FFF3D9"
+      ]
+    },
+    {
+      "id": "bio-cellular-micro",
+      "title_zh": "三维医学解剖与细胞剖面",
+      "title_en": "Clinical Anatomy & Cellular Cutaways",
+      "palette_path": "palettes/bio-cellular-micro.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#CDE7FA",
+        "#9F4225",
+        "#F2ACA3",
+        "#EBC184",
+        "#922E48",
+        "#414990"
+      ]
+    },
+    {
+      "id": "blackhole-glsl",
+      "title_zh": "黑洞引力透镜着色器",
+      "title_en": "Relativistic Black Hole",
+      "palette_path": "palettes/blackhole-glsl.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#090519",
+        "#56245E",
+        "#FF5321",
+        "#FFBF52",
+        "#3865FC",
+        "#8EEBFF",
+        "#FFFDEB",
+        "#FF1015"
+      ]
+    },
+    {
+      "id": "border-microcartography",
+      "title_zh": "边界微地理图解",
+      "title_en": "Border Microcartography",
+      "palette_path": "palettes/border-microcartography.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#0D304E",
+        "#768445",
+        "#DFCB96",
+        "#D00D30",
+        "#050507",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "branch-hardware-3d",
+      "title_zh": "三维芯片与硬件剖视",
+      "title_en": "3D Microchip & Silicon Cutaway",
+      "palette_path": "palettes/branch-hardware-3d.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#1E1E1E",
+        "#BEBFBA",
+        "#58615E",
+        "#AAA9A3",
+        "#C77B4E",
+        "#FBEC65",
+        "#30D7F4"
+      ]
+    },
+    {
+      "id": "canon-ship-turntable",
+      "title_zh": "影视舰船美学转台拆解",
+      "title_en": "Cinematic Ship Turntable",
+      "palette_path": "palettes/canon-ship-turntable.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#101722",
+        "#718499",
+        "#D5D2BF",
+        "#EB4828",
+        "#FFC256"
+      ]
+    },
+    {
+      "id": "casually-minimal-doodle",
+      "title_zh": "极简涂鸦冷幽默科普",
+      "title_en": "Deadpan Minimalist Stick Doodle",
+      "palette_path": "palettes/casually-minimal-doodle.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FFFFFF",
+        "#000000",
+        "#79C9FF",
+        "#F40000",
+        "#F7BA61",
+        "#C5ECFD",
+        "#FAFF0C",
+        "#BB3EE0",
+        "#75FF59"
+      ]
+    },
+    {
+      "id": "cellular-bio-3d",
+      "title_zh": "微距三维细胞与分子生命世界",
+      "title_en": "Bioluminescent Microscopic 3D Biology",
+      "palette_path": "palettes/cellular-bio-3d.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#4F0A1E",
+        "#E7C1C3",
+        "#032B34",
+        "#176864",
+        "#95C9C2",
+        "#C8ECF4",
+        "#29424E",
+        "#628997",
+        "#183643"
+      ]
+    },
+    {
+      "id": "cgpgrey-stick-logic",
+      "title_zh": "极简黑白火柴人逻辑图解",
+      "title_en": "Monochrome Stick-Figure Logic",
+      "palette_path": "palettes/cgpgrey-stick-logic.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#050505",
+        "#D4D4D4",
+        "#B4B4B4",
+        "#393F49",
+        "#487EA4",
+        "#6C8F59",
+        "#183998",
+        "#C21223",
+        "#087458",
+        "#F9CE49"
+      ]
+    },
+    {
+      "id": "cinema-code-diff",
+      "title_zh": "代码重构与性能火焰图",
+      "title_en": "Code Diff & Flamegraph",
+      "palette_path": "palettes/cinema-code-diff.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F2EFE9",
+        "#DDD7CC",
+        "#DC2626",
+        "#059669",
+        "#18181B"
+      ]
+    },
+    {
+      "id": "civic-infra-exploded",
+      "title_zh": "市政基础设施爆炸分解动画",
+      "title_en": "Civic Infrastructure Exploded",
+      "palette_path": "palettes/civic-infra-exploded.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#041626",
+        "#126479",
+        "#73DDE8",
+        "#FF9845",
+        "#FFE0A1",
+        "#F6FAFF"
+      ]
+    },
+    {
+      "id": "clean-vector-explainer",
+      "title_zh": "极简矢量视觉科普",
+      "title_en": "Clean Vector Explainer",
+      "palette_path": "palettes/clean-vector-explainer.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#B9E6F7",
+        "#162A45",
+        "#FF7848",
+        "#3677F6",
+        "#16B994",
+        "#FFF8E6"
+      ]
+    },
+    {
+      "id": "cli-terminal-launch",
+      "title_zh": "毛玻璃终端工具演示",
+      "title_en": "Frosted CLI Walkthrough",
+      "palette_path": "palettes/cli-terminal-launch.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F2EFE9",
+        "#D4D4D8",
+        "#18181B",
+        "#EA580C",
+        "#059669"
+      ]
+    },
+    {
+      "id": "clinical-procedure-3d",
+      "title_zh": "临床手术／分娩流程 3D",
+      "title_en": "Clinical Procedures & Childbirth in 3D",
+      "palette_path": "palettes/clinical-procedure-3d.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#072A34",
+        "#12666B",
+        "#ECA378",
+        "#D87561",
+        "#FFF6E9"
+      ]
+    },
+    {
+      "id": "coldfusion-empire",
+      "title_zh": "暗黑科技与商业纪实",
+      "title_en": "Dark Tech Empire Documentary",
+      "palette_path": "palettes/coldfusion-empire.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#07111E",
+        "#343438",
+        "#CDCDCE",
+        "#FEFEFE",
+        "#83BDD1",
+        "#FFC728",
+        "#C50035",
+        "#62330D"
+      ]
+    },
+    {
+      "id": "cosmos-ambient-odyssey",
+      "title_zh": "氛围宇宙漫游片",
+      "title_en": "Ambient Cosmos Odyssey",
+      "palette_path": "palettes/cosmos-ambient-odyssey.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#02040C",
+        "#235796",
+        "#91DFFF",
+        "#856ACD",
+        "#FE948E",
+        "#FFF6E9"
+      ]
+    },
+    {
+      "id": "crash-physics-3d",
+      "title_zh": "三维车辆动力学与碰撞仿真演练",
+      "title_en": "3D Vehicle Trajectory & Impact Physics",
+      "palette_path": "palettes/crash-physics-3d.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#D8E233",
+        "#A8D3EA",
+        "#C4BDB7",
+        "#24272B",
+        "#5A181F",
+        "#FBF3B7",
+        "#A0E9CF"
+      ]
+    },
+    {
+      "id": "cyberpunk-glitch",
+      "title_zh": "高反差工业故障界面",
+      "title_en": "Industrial Glitch HUD",
+      "palette_path": "palettes/cyberpunk-glitch.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#0F1117",
+        "#1B1F2A",
+        "#F43F5E",
+        "#22D3EE",
+        "#F8FAFC"
+      ]
+    },
+    {
+      "id": "day30-challenge-tracker",
+      "title_zh": "30 天副业挑战实测榜",
+      "title_en": "30-Day Experiment Scoreboard",
+      "palette_path": "palettes/day30-challenge-tracker.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F2EFE9",
+        "#DDD7CC",
+        "#D97706",
+        "#059669",
+        "#18181B"
+      ]
+    },
+    {
+      "id": "dayone-docu-essay",
+      "title_zh": "冷灰线条与单点猩红视觉随笔",
+      "title_en": "Monochrome Ink & Crimson Essay",
+      "palette_path": "palettes/dayone-docu-essay.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#0C0C0C",
+        "#040404",
+        "#2B2C3E",
+        "#646470",
+        "#DFDECD",
+        "#EEE9D5",
+        "#CF2D32"
+      ]
+    },
+    {
+      "id": "desktop-stickman-studio",
+      "title_zh": "桌面交互火柴人动画",
+      "title_en": "Desktop Stickman Animation",
+      "palette_path": "palettes/desktop-stickman-studio.json",
+      "palette_source": "style.json + v3 conventions",
+      "material": {
+        "line_weight": "medium-bold vector",
+        "corner_radius": "18–30px soft rounds",
+        "shadow": "soft purple-black drop shadows",
+        "flat_or_3d": "flat vector with light shading",
+        "stickman": "two-bone limbs, black stroke",
+        "cursor": "white arrow with blue underside"
+      },
+      "typography": {
+        "sans": "\"Noto Sans CJK SC\",\"Noto Sans SC\",sans-serif",
+        "title_px_landscape": 64,
+        "subtitle_px_landscape": 78,
+        "subtitle_side_margin_px": 110
+      }
+    },
+    {
+      "id": "domain-knowledge-poster",
+      "title_zh": "学科全景知识导图",
+      "title_en": "Subject Map & Knowledge Poster",
+      "palette_path": "palettes/domain-knowledge-poster.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FFBDA8",
+        "#A9D9EF",
+        "#DAADE2",
+        "#ACD488",
+        "#FFF6DD",
+        "#211B23"
+      ]
+    },
+    {
+      "id": "domino-chain-3d",
+      "title_zh": "三维多米诺复利连锁",
+      "title_en": "Exponential Domino Chain",
+      "palette_path": "palettes/domino-chain-3d.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#D9DEDA",
+        "#596976",
+        "#EFD9AC",
+        "#908547",
+        "#91BEED",
+        "#22282D"
+      ]
+    },
+    {
+      "id": "dopamine-brain-spike",
+      "title_zh": "神经通路医学图解",
+      "title_en": "Neural Pathway Medical Diagram",
+      "palette_path": "palettes/dopamine-brain-spike.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#000000",
+        "#081478",
+        "#244BFF",
+        "#FFF576",
+        "#48C474",
+        "#FFA36D",
+        "#81E6CA",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "eastory-frontline-map",
+      "title_zh": "动态战线与兵团推进地图",
+      "title_en": "Animated Frontline War Map",
+      "palette_path": "palettes/eastory-frontline-map.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#736E5B",
+        "#B56548",
+        "#E9EDED",
+        "#557093",
+        "#D3675E",
+        "#E8B598",
+        "#742F28",
+        "#F3DF69"
+      ]
+    },
+    {
+      "id": "empire-rank-timeline",
+      "title_zh": "帝国排行时间轴",
+      "title_en": "Empire Rank Timeline",
+      "palette_path": "palettes/empire-rank-timeline.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#393E41",
+        "#5CABCB",
+        "#EBEBEB",
+        "#FF8083",
+        "#F5B840",
+        "#389672",
+        "#9369BA",
+        "#E94C58"
+      ]
+    },
+    {
+      "id": "empire-territory-timelapse",
+      "title_zh": "商业版图扩张延时地图",
+      "title_en": "Market Conquest Map Timelapse",
+      "palette_path": "palettes/empire-territory-timelapse.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#070707",
+        "#FF8A00",
+        "#FFFFFF",
+        "#FFEA19",
+        "#C99865",
+        "#176575"
+      ]
+    },
+    {
+      "id": "engineering-force-diagram",
+      "title_zh": "工程受力图解",
+      "title_en": "Engineering Force Diagram",
+      "palette_path": "palettes/engineering-force-diagram.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#073782",
+        "#080F28",
+        "#900037",
+        "#49DEFF",
+        "#FFD458",
+        "#FAFCFF"
+      ]
+    },
+    {
+      "id": "epichistory-3d-campaign",
+      "title_zh": "戏剧化三维历史战役",
+      "title_en": "Atmospheric 3D Historical Campaign",
+      "palette_path": "palettes/epichistory-3d-campaign.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#DCECF4",
+        "#535660",
+        "#420F45",
+        "#661D26",
+        "#D7AB64",
+        "#1A303C",
+        "#457267",
+        "#F6EEE2"
+      ]
+    },
+    {
+      "id": "evolution-agent-blobs",
+      "title_zh": "进化智能体斑点模拟",
+      "title_en": "Evolutionary Blob Agents",
+      "palette_path": "palettes/evolution-agent-blobs.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#1B1C1E",
+        "#F6F3EB",
+        "#F4EC66",
+        "#4799BF",
+        "#EF705B",
+        "#FFBD29"
+      ]
+    },
+    {
+      "id": "exploded-3d",
+      "title_zh": "液冷计算节点三维剖视",
+      "title_en": "3D Compute Node Cutaway",
+      "palette_path": "palettes/exploded-3d.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#101C29",
+        "#C7D4DE",
+        "#E58649",
+        "#42D7FF",
+        "#63F5BD",
+        "#FFC266"
+      ]
+    },
+    {
+      "id": "fern-3d-crime-room",
+      "title_zh": "三维案件空间还原",
+      "title_en": "3D Isometric Crime Scene",
+      "palette_path": "palettes/fern-3d-crime-room.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#0A1420",
+        "#90A4AF",
+        "#72E6FF",
+        "#FFAA42",
+        "#FF3752",
+        "#F4F4EC"
+      ]
+    },
+    {
+      "id": "finance-diorama-3d",
+      "title_zh": "财经历史立体微缩场景与股市叙事",
+      "title_en": "Stylized Finance History Diorama",
+      "palette_path": "palettes/finance-diorama-3d.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#19191F",
+        "#1C2335",
+        "#614136",
+        "#AB7954",
+        "#F9F2D9",
+        "#45635D",
+        "#C95356"
+      ]
+    },
+    {
+      "id": "flotilla-track-diagram",
+      "title_zh": "舰队航迹作战图解",
+      "title_en": "Flotilla Track Diagram",
+      "palette_path": "palettes/flotilla-track-diagram.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#041524",
+        "#FFD21B",
+        "#33CFFA",
+        "#FAFBEE",
+        "#F76410",
+        "#56BC2C"
+      ]
+    },
+    {
+      "id": "founder-mrr-milestone",
+      "title_zh": "独立开发营收里程碑",
+      "title_en": "Founder Revenue Milestone",
+      "palette_path": "palettes/founder-mrr-milestone.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#DCEAF7",
+        "#1E4E8C",
+        "#FFFFFF",
+        "#D4AF37",
+        "#0F172A"
+      ]
+    },
+    {
+      "id": "geo-puzzle-diagram",
+      "title_zh": "地理冷知识图解",
+      "title_en": "Geography Puzzles",
+      "palette_path": "palettes/geo-puzzle-diagram.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#E4CBA9",
+        "#4866A4",
+        "#548479",
+        "#FFDA16",
+        "#151419",
+        "#DA4328"
+      ]
+    },
+    {
+      "id": "geohistory-map-chronicle",
+      "title_zh": "平面历史版图演变图",
+      "title_en": "Flat Atlas & Border Timelapse",
+      "palette_path": "palettes/geohistory-map-chronicle.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#1585AB",
+        "#F2F2F2",
+        "#F55464",
+        "#8EA2F9",
+        "#F690F6",
+        "#FFDE14"
+      ]
+    },
+    {
+      "id": "geopolitics-chokepoint",
+      "title_zh": "三维地缘地图与航道",
+      "title_en": "3D Geopolitical Map & Globe",
+      "palette_path": "palettes/geopolitics-chokepoint.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#0B2531",
+        "#DBC39A",
+        "#F4EBD4",
+        "#FFDA36",
+        "#71E9ED",
+        "#FF4A32"
+      ]
+    },
+    {
+      "id": "github-3d-skyline",
+      "title_zh": "开源贡献 3D 天际线",
+      "title_en": "Commit Skyline",
+      "palette_path": "palettes/github-3d-skyline.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#060D14",
+        "#10B981",
+        "#34D399",
+        "#FACC15",
+        "#E2E8F0"
+      ]
+    },
+    {
+      "id": "globaldata-3d-scale",
+      "title_zh": "纯黑摄影棚级 3D 尺度排队对比",
+      "title_en": "Dark Studio 3D Scale Arena",
+      "palette_path": "palettes/globaldata-3d-scale.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#000000",
+        "#545454",
+        "#343434",
+        "#C0B9B3",
+        "#BABDC4",
+        "#C3B09C",
+        "#F4F4F4"
+      ]
+    },
+    {
+      "id": "heritage-architecture-walk",
+      "title_zh": "古迹建筑三维漫游",
+      "title_en": "Heritage Architecture Walk",
+      "palette_path": "palettes/heritage-architecture-walk.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F0E3CB",
+        "#CBB494",
+        "#AA5032",
+        "#762F2B",
+        "#C99C51",
+        "#394638",
+        "#342924"
+      ]
+    },
+    {
+      "id": "hoog-3d-monolith",
+      "title_zh": "电影感三维建筑与工程科普",
+      "title_en": "Stylized 3D Civil Engineering",
+      "palette_path": "palettes/hoog-3d-monolith.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#DEDBCD",
+        "#944347",
+        "#C98A37",
+        "#12181E",
+        "#1F2520",
+        "#F3F6F5"
+      ]
+    },
+    {
+      "id": "illustrated-civilization-story",
+      "title_zh": "深色网格手绘历史插画",
+      "title_en": "Hand-Drawn Chalkboard History",
+      "palette_path": "palettes/illustrated-civilization-story.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#232726",
+        "#242328",
+        "#DCDCDC",
+        "#171219",
+        "#F3C441",
+        "#E6C68B",
+        "#BD2A3A",
+        "#27728B",
+        "#614B78"
+      ]
+    },
+    {
+      "id": "industrial-flow-cutaway",
+      "title_zh": "工业流程剖视动画",
+      "title_en": "Industrial Flow Cutaway",
+      "palette_path": "palettes/industrial-flow-cutaway.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#030608",
+        "#94DFE9",
+        "#D7DFE6",
+        "#FF941B",
+        "#FFF126"
+      ]
+    },
+    {
+      "id": "inflation-basket-shrink",
+      "title_zh": "通胀缩水与百元购买力变迁",
+      "title_en": "Purchasing Power & Shrinkflation",
+      "palette_path": "palettes/inflation-basket-shrink.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FFCF36",
+        "#101116",
+        "#FFF6DE",
+        "#C42021",
+        "#AB732B"
+      ]
+    },
+    {
+      "id": "infographics-flat-motion",
+      "title_zh": "高饱和扁平矢量科普剧场",
+      "title_en": "Bold Flat Motion Infographic",
+      "palette_path": "palettes/infographics-flat-motion.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#2DC9B3",
+        "#6FE0CC",
+        "#D9A947",
+        "#AD3131",
+        "#6C8782",
+        "#0D0C2B",
+        "#F5F3E7"
+      ]
+    },
+    {
+      "id": "intuitive-3d-physics",
+      "title_zh": "直观三维物理演示",
+      "title_en": "Intuitive 3D Physics",
+      "palette_path": "palettes/intuitive-3d-physics.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#000000",
+        "#FFCA22",
+        "#FF1018",
+        "#173DFF",
+        "#28ED42",
+        "#75E5FF"
+      ]
+    },
+    {
+      "id": "iphone-spatial-reel",
+      "title_zh": "3D 移动应用摄影棚",
+      "title_en": "Mobile Studio Reel",
+      "palette_path": "palettes/iphone-spatial-reel.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F5EFE6",
+        "#111827",
+        "#2563EB",
+        "#EC4899",
+        "#10B981"
+      ]
+    },
+    {
+      "id": "kento-bento-blueprint",
+      "title_zh": "纸艺卡通案件故事板",
+      "title_en": "Paper-Cut Heist Blueprint",
+      "palette_path": "palettes/kento-bento-blueprint.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#18171F",
+        "#EEB474",
+        "#38452B",
+        "#476C96",
+        "#4E2B4B",
+        "#FAF3ED",
+        "#B53031"
+      ]
+    },
+    {
+      "id": "kinetic-data-poster",
+      "title_zh": "动能数据海报",
+      "title_en": "Kinetic Data Poster",
+      "palette_path": "palettes/kinetic-data-poster.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#211E36",
+        "#FFCF49",
+        "#F9F7EF",
+        "#EA2643",
+        "#829BCD",
+        "#100F19"
+      ]
+    },
+    {
+      "id": "kinetic-stomp-drums",
+      "title_zh": "节奏撞色满版字卡",
+      "title_en": "Percussion Type Stomp",
+      "palette_path": "palettes/kinetic-stomp-drums.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#BEF264",
+        "#09090B",
+        "#2563EB",
+        "#FB7185",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "kurzgesagt-cosmos",
+      "title_zh": "高饱和扁平矢量科普",
+      "title_en": "Flat Vector Science Cosmos",
+      "palette_path": "palettes/kurzgesagt-cosmos.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#78EBF9",
+        "#56FFE8",
+        "#153E32",
+        "#3D1662",
+        "#FF5770",
+        "#ED278F",
+        "#FFD349",
+        "#F2FFFA"
+      ]
+    },
+    {
+      "id": "lemmino-noir-dossier",
+      "title_zh": "极简暗黑悬案档案",
+      "title_en": "Dark Minimalist Mystery Dossier",
+      "palette_path": "palettes/lemmino-noir-dossier.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#101010",
+        "#EAE9E5",
+        "#C9CDD0",
+        "#D83D43",
+        "#98B7BA",
+        "#C7AD79"
+      ]
+    },
+    {
+      "id": "lesics-engineering-3d",
+      "title_zh": "高精密三维电机与物理拆解",
+      "title_en": "3D Electromechanical Cutaway",
+      "palette_path": "palettes/lesics-engineering-3d.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F2F2F2",
+        "#9E9E9E",
+        "#29292C",
+        "#BFC1C3",
+        "#CB733B",
+        "#00F2FA",
+        "#F4AC19",
+        "#00C848",
+        "#FFED16"
+      ]
+    },
+    {
+      "id": "liquid-glass-manifesto",
+      "title_zh": "液态毛玻璃与衬线宣言",
+      "title_en": "Liquid Glass & Serif Manifesto",
+      "palette_path": "palettes/liquid-glass-manifesto.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FBF9F5",
+        "#14161C",
+        "#E11D48",
+        "#93C5FD",
+        "#5A5E6B"
+      ]
+    },
+    {
+      "id": "llm-transformer-3d",
+      "title_zh": "三维矩阵与数学可视化",
+      "title_en": "3D Neural & Math Matrix",
+      "palette_path": "palettes/llm-transformer-3d.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#080808",
+        "#FAF9F5",
+        "#58C4DD",
+        "#83C167",
+        "#FC6255",
+        "#FFFF00",
+        "#FFE36A"
+      ]
+    },
+    {
+      "id": "local-vs-cloud-stack",
+      "title_zh": "云端与本地私有算力对比",
+      "title_en": "Cloud vs. Local AI Architecture",
+      "palette_path": "palettes/local-vs-cloud-stack.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F2EFE9",
+        "#DDD7CC",
+        "#18181B",
+        "#059669",
+        "#DC2626"
+      ]
+    },
+    {
+      "id": "macbook-3d-showcase",
+      "title_zh": "3D 笔记本实机揭幕",
+      "title_en": "Titanium Laptop Reveal",
+      "palette_path": "palettes/macbook-3d-showcase.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FBF9F5",
+        "#D4D4D8",
+        "#18181B",
+        "#2563EB",
+        "#52525B"
+      ]
+    },
+    {
+      "id": "machine-cutaway-3d",
+      "title_zh": "三维机械剖视拆解",
+      "title_en": "3D Engineering Cutaway",
+      "palette_path": "palettes/machine-cutaway-3d.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#090A0C",
+        "#F4B633",
+        "#C6CDD2",
+        "#40C363",
+        "#169BFF",
+        "#FF5627"
+      ]
+    },
+    {
+      "id": "macmave-3d-mystery",
+      "title_zh": "电影级暗夜三维悬疑场景",
+      "title_en": "Noir 3D Night Mystery Scene",
+      "palette_path": "palettes/macmave-3d-mystery.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#021627",
+        "#1F3A53",
+        "#3C5E7D",
+        "#82A1B9",
+        "#062024",
+        "#46120C",
+        "#CC8C48",
+        "#E5CF99"
+      ]
+    },
+    {
+      "id": "macro-cycle-clock",
+      "title_zh": "宏观经济齿轮传动图",
+      "title_en": "Macroeconomic Gear Train",
+      "palette_path": "palettes/macro-cycle-clock.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#030921",
+        "#FBF8EE",
+        "#D7BD83",
+        "#9D6230",
+        "#B35132",
+        "#274263"
+      ]
+    },
+    {
+      "id": "magnates-corkboard",
+      "title_zh": "调查档案软木板",
+      "title_en": "Investigative Evidence Board",
+      "palette_path": "palettes/magnates-corkboard.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#171213",
+        "#855736",
+        "#E7AC51",
+        "#F32238",
+        "#FFF4DC"
+      ]
+    },
+    {
+      "id": "metro-line-growth",
+      "title_zh": "地铁线路年代生长图",
+      "title_en": "Metro Line Growth",
+      "palette_path": "palettes/metro-line-growth.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#ACCCDF",
+        "#DEDEDC",
+        "#EC1625",
+        "#1244C7",
+        "#008949",
+        "#E7AA00",
+        "#101216"
+      ]
+    },
+    {
+      "id": "military-toe-cards",
+      "title_zh": "编制装备卡组图解",
+      "title_en": "Military TO&E Cards",
+      "palette_path": "palettes/military-toe-cards.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#101913",
+        "#F8EBC7",
+        "#697345",
+        "#0B3531",
+        "#F6A435",
+        "#C33922"
+      ]
+    },
+    {
+      "id": "mindset-minimal-ink",
+      "title_zh": "极简思维哲理动画",
+      "title_en": "Minimal Ink Mindset Essays",
+      "palette_path": "palettes/mindset-minimal-ink.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#30302F",
+        "#FAF7EF",
+        "#FF6461",
+        "#B6B5AD",
+        "#454542"
+      ]
+    },
+    {
+      "id": "motorsport-crash-replay",
+      "title_zh": "赛车事故三维复盘",
+      "title_en": "Motorsport Crash Replay",
+      "palette_path": "palettes/motorsport-crash-replay.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#E71024",
+        "#1353C7",
+        "#FFC328",
+        "#58595D",
+        "#0B1018",
+        "#F7FAFF"
+      ]
+    },
+    {
+      "id": "nasa-cosmos-sim",
+      "title_zh": "科学级天体与轨道三维仿真",
+      "title_en": "Scientific Orbital & Space Simulation",
+      "palette_path": "palettes/nasa-cosmos-sim.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#060606",
+        "#1B1C30",
+        "#80604E",
+        "#9991B8",
+        "#E1D6E7",
+        "#F67720",
+        "#F9D972",
+        "#FDF8B1"
+      ]
+    },
+    {
+      "id": "nation-animated-chronicle",
+      "title_zh": "国家动画编年史",
+      "title_en": "Nation Animated Chronicle",
+      "palette_path": "palettes/nation-animated-chronicle.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#A32140",
+        "#E6B15B",
+        "#36567B",
+        "#428575",
+        "#EED4A1",
+        "#20151E"
+      ]
+    },
+    {
+      "id": "nautical-diagram-cutaway",
+      "title_zh": "航海工程矢量剖视图解",
+      "title_en": "Nautical Engineering Cutaways",
+      "palette_path": "palettes/nautical-diagram-cutaway.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#04224A",
+        "#007ACE",
+        "#67E5FF",
+        "#F6FBFF",
+        "#FF9827",
+        "#FF303A",
+        "#B5FF32"
+      ]
+    },
+    {
+      "id": "naval-convoy-chart",
+      "title_zh": "海战船队航迹图",
+      "title_en": "Naval Convoy Chart",
+      "palette_path": "palettes/naval-convoy-chart.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#121725",
+        "#454F65",
+        "#B6B9C2",
+        "#F4EDDA",
+        "#AB3026",
+        "#EBA755"
+      ]
+    },
+    {
+      "id": "old-vs-new-workflow",
+      "title_zh": "传统与 AI 效率分屏对比",
+      "title_en": "Manual vs. AI Split Comparison",
+      "palette_path": "palettes/old-vs-new-workflow.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F2EFE9",
+        "#DDD7CC",
+        "#DC2626",
+        "#2563EB",
+        "#18181B"
+      ]
+    },
+    {
+      "id": "ops-room-track",
+      "title_zh": "战术海空单位航迹推演",
+      "title_en": "Tactical Radar & Naval Unit Tracks",
+      "palette_path": "palettes/ops-room-track.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#071C29",
+        "#226065",
+        "#81905A",
+        "#64DBFF",
+        "#FF6552",
+        "#FFCF78",
+        "#FFF9E9"
+      ]
+    },
+    {
+      "id": "organ-physiology-anim",
+      "title_zh": "清晰解剖结构与生理过程演示",
+      "title_en": "Clean Clinical Anatomy & Bloodflow",
+      "palette_path": "palettes/organ-physiology-anim.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FFFFFF",
+        "#0D0306",
+        "#AA060D",
+        "#D9B078",
+        "#101010",
+        "#213EB2",
+        "#FEAA9C",
+        "#783B91",
+        "#4D767A"
+      ]
+    },
+    {
+      "id": "oversimplified-history-stage",
+      "title_zh": "Q版卡通趣味历史地图",
+      "title_en": "Comic Character & Map History",
+      "palette_path": "palettes/oversimplified-history-stage.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FAF0E7",
+        "#393536",
+        "#538B34",
+        "#5DAA2A",
+        "#646043",
+        "#3B51B7",
+        "#C31136",
+        "#BC682A"
+      ]
+    },
+    {
+      "id": "pareto-80-20-lever",
+      "title_zh": "极简效率与杠杆图解",
+      "title_en": "Minimalist Productivity & Lever Diagram",
+      "palette_path": "palettes/pareto-80-20-lever.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F8F8F8",
+        "#009ECC",
+        "#E9090B",
+        "#F5B638",
+        "#101013"
+      ]
+    },
+    {
+      "id": "pharma-moa-whiteboard",
+      "title_zh": "药理作用机制白板",
+      "title_en": "Pharmacology MOA Whiteboard",
+      "palette_path": "palettes/pharma-moa-whiteboard.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FFFFFF",
+        "#131315",
+        "#39B7F6",
+        "#F3B4A7",
+        "#247E55",
+        "#8346B5",
+        "#C82B39"
+      ]
+    },
+    {
+      "id": "polity-year-morph",
+      "title_zh": "版图逐年变形地图",
+      "title_en": "Year-by-Year Political Atlas",
+      "palette_path": "palettes/polity-year-morph.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#151516",
+        "#535355",
+        "#61F345",
+        "#198DE4",
+        "#38D7F5",
+        "#F73E85",
+        "#F29A24",
+        "#E02134"
+      ]
+    },
+    {
+      "id": "polymatter-vector-econ",
+      "title_zh": "低饱和矢量经济图解",
+      "title_en": "Pastel Vector Economics",
+      "palette_path": "palettes/polymatter-vector-econ.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#191F18",
+        "#F0F7EF",
+        "#13359D",
+        "#F9F4E8",
+        "#D56242",
+        "#64AEA5",
+        "#192D49",
+        "#64C66A"
+      ]
+    },
+    {
+      "id": "ponzi-pyramid-collapse",
+      "title_zh": "三维庞氏金字塔崩塌",
+      "title_en": "3D Ponzi Liquidity Collapse",
+      "palette_path": "palettes/ponzi-pyramid-collapse.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#BC2026",
+        "#FFFFFF",
+        "#090909",
+        "#ED554C",
+        "#28A6D9",
+        "#AACA35",
+        "#FFD450",
+        "#D49B33"
+      ]
+    },
+    {
+      "id": "pricing-tier-magnet",
+      "title_zh": "高转化定价页聚光灯演示",
+      "title_en": "SaaS Pricing & Pro-Tier Spotlight",
+      "palette_path": "palettes/pricing-tier-magnet.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FBF9F5",
+        "#EAE5DC",
+        "#2563EB",
+        "#D4AF37",
+        "#14161C"
+      ]
+    },
+    {
+      "id": "product-hunt-teaser",
+      "title_zh": "产品首发路演短片",
+      "title_en": "Launch Day Reel",
+      "palette_path": "palettes/product-hunt-teaser.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F2EFE9",
+        "#DDD7CC",
+        "#EA580C",
+        "#D4AF37",
+        "#18181B"
+      ]
+    },
+    {
+      "id": "prompt-to-profit-loop",
+      "title_zh": "多平台内容分发飞轮",
+      "title_en": "Multi-Channel Content Flywheel",
+      "palette_path": "palettes/prompt-to-profit-loop.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FBF9F5",
+        "#EAE5DC",
+        "#D4AF37",
+        "#2563EB",
+        "#14161C"
+      ]
+    },
+    {
+      "id": "quantum-fluid-shader",
+      "title_zh": "流光干涉场品牌视觉",
+      "title_en": "Iridescent Wavefield",
+      "palette_path": "palettes/quantum-fluid-shader.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#0F1117",
+        "#1B1F2A",
+        "#38BDF8",
+        "#E2E8F0",
+        "#F59E0B"
+      ]
+    },
+    {
+      "id": "quiz-countdown-hook",
+      "title_zh": "5 秒倒计时互动竞猜短片",
+      "title_en": "5-Second Brain-Teaser Quiz Reel",
+      "palette_path": "palettes/quiz-countdown-hook.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FBF9F5",
+        "#EAE5DC",
+        "#2563EB",
+        "#D97706",
+        "#14161C"
+      ]
+    },
+    {
+      "id": "quote-highlighter-reel",
+      "title_zh": "精装金句荧光笔划线短片",
+      "title_en": "Editorial Book Quote Highlighter",
+      "palette_path": "palettes/quote-highlighter-reel.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#372E2B",
+        "#D79A35",
+        "#438E73",
+        "#FAEBCB",
+        "#382B22"
+      ]
+    },
+    {
+      "id": "realdata-3d-columns",
+      "title_zh": "三维地标高度排队对比",
+      "title_en": "3D Monument Scale Comparison",
+      "palette_path": "palettes/realdata-3d-columns.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#DDF9FA",
+        "#899FB2",
+        "#384F77",
+        "#10151D",
+        "#FFFFFF",
+        "#F9D525",
+        "#DD8D32",
+        "#68A997"
+      ]
+    },
+    {
+      "id": "receipt-expose-scroll",
+      "title_zh": "长账单逐项暴击揭秘",
+      "title_en": "Itemized Cost Receipt Unroll",
+      "palette_path": "palettes/receipt-expose-scroll.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#211D22",
+        "#FF5C68",
+        "#EABB84",
+        "#FFF0CE",
+        "#75696C"
+      ]
+    },
+    {
+      "id": "rich-vs-broke-cashflow",
+      "title_zh": "双路径现金流图解",
+      "title_en": "Dual-Path Cashflow Diagram",
+      "palette_path": "palettes/rich-vs-broke-cashflow.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#60275F",
+        "#FFD51B",
+        "#FFFFFF",
+        "#504B92",
+        "#EB1764",
+        "#14345A",
+        "#27D699"
+      ]
+    },
+    {
+      "id": "rise-fall-map-essay",
+      "title_zh": "粗线扁平历史人物与版图叙事",
+      "title_en": "Bold Flat History Character & Map",
+      "palette_path": "palettes/rise-fall-map-essay.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F57783",
+        "#067447",
+        "#F5CD4B",
+        "#010026",
+        "#3CD96C",
+        "#F3B351",
+        "#181419",
+        "#FFF6D9",
+        "#679FA4"
+      ]
+    },
+    {
+      "id": "saas-spatial-tour",
+      "title_zh": "空间毛玻璃界面导览",
+      "title_en": "Spatial Glass Walkthrough",
+      "palette_path": "palettes/saas-spatial-tour.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FBF9F5",
+        "#EAE5DC",
+        "#2563EB",
+        "#93C5FD",
+        "#14161C"
+      ]
+    },
+    {
+      "id": "satire-punch-explainer",
+      "title_zh": "高能吐槽硬核科普",
+      "title_en": "Satire Punch Explainer",
+      "palette_path": "palettes/satire-punch-explainer.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#020202",
+        "#5DDDE5",
+        "#F8F8F4",
+        "#FF3D41",
+        "#4DE983",
+        "#62A6FF",
+        "#FF863D",
+        "#FFD454"
+      ]
+    },
+    {
+      "id": "schooloflife-vintage-collage",
+      "title_zh": "复古纸面拼贴哲理动画",
+      "title_en": "Vintage Paper-Collage Essay",
+      "palette_path": "palettes/schooloflife-vintage-collage.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#CE9E54",
+        "#F8D5B5",
+        "#8C4845",
+        "#8A6F42",
+        "#60493B",
+        "#C8ACDD",
+        "#F74F0E",
+        "#13E3CB",
+        "#0F0E0D",
+        "#FCFCFC"
+      ]
+    },
+    {
+      "id": "science-scale-journeys",
+      "title_zh": "航天与星际尺度三维演进",
+      "title_en": "3D Aerospace & Cosmic Scale",
+      "palette_path": "palettes/science-scale-journeys.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#CFD4C4",
+        "#525E69",
+        "#F9F6E8",
+        "#B1110C",
+        "#E87F36",
+        "#483C6C",
+        "#3D84B2",
+        "#112732",
+        "#000000"
+      ]
+    },
+    {
+      "id": "side-hustle-scoreboard",
+      "title_zh": "商业回报排行计分板",
+      "title_en": "ROI Tier & Ranking Scoreboard",
+      "palette_path": "palettes/side-hustle-scoreboard.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#DCEAF7",
+        "#1E4E8C",
+        "#FFFFFF",
+        "#D4AF37",
+        "#0F172A"
+      ]
+    },
+    {
+      "id": "siege-fortress-diagram",
+      "title_zh": "要塞攻城剖面图解",
+      "title_en": "Siege Fortress Diagram",
+      "palette_path": "palettes/siege-fortress-diagram.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#209FE4",
+        "#699342",
+        "#F5E3BD",
+        "#91232B",
+        "#201A1C"
+      ]
+    },
+    {
+      "id": "social-thread-viral",
+      "title_zh": "社媒长帖与对话拆解",
+      "title_en": "Thread & Chat Breakdown",
+      "palette_path": "palettes/social-thread-viral.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FBF9F5",
+        "#EAE5DC",
+        "#0284C7",
+        "#F43F5E",
+        "#14161C"
+      ]
+    },
+    {
+      "id": "spatial-command-k",
+      "title_zh": "快捷命令流光面板",
+      "title_en": "Command-K Spotlight",
+      "palette_path": "palettes/spatial-command-k.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F2EFE9",
+        "#DDD7CC",
+        "#18181B",
+        "#D97706",
+        "#2563EB"
+      ]
+    },
+    {
+      "id": "speculative-ship-systems",
+      "title_zh": "科幻舰体系统剖视",
+      "title_en": "Speculative Ship Systems",
+      "palette_path": "palettes/speculative-ship-systems.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FFCC00",
+        "#0A0B0D",
+        "#F9E3C7",
+        "#DA2139",
+        "#71E8FF",
+        "#F4F6F8"
+      ]
+    },
+    {
+      "id": "split-timeline-heist",
+      "title_zh": "双线同步逃脱复盘",
+      "title_en": "Split Timeline Heist",
+      "palette_path": "palettes/split-timeline-heist.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#C5B8A4",
+        "#F5EBD6",
+        "#17232B",
+        "#EAB565",
+        "#FF560B",
+        "#F32809",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "sports-telestrator",
+      "title_zh": "赛场定格战术图解",
+      "title_en": "3D Sports Tactical Telestrator",
+      "palette_path": "palettes/sports-telestrator.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#2BCE7D",
+        "#128455",
+        "#FFDA59",
+        "#101827",
+        "#F5FF40",
+        "#ED3651",
+        "#FFFEF2"
+      ]
+    },
+    {
+      "id": "spotlight-map-flyover",
+      "title_zh": "聚光灯暗黑地缘故事地图",
+      "title_en": "Dark Topographic Spotlight Map",
+      "palette_path": "palettes/spotlight-map-flyover.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#061827",
+        "#137384",
+        "#55DDD3",
+        "#FFC134",
+        "#FA4939",
+        "#FFFDF6",
+        "#050506"
+      ]
+    },
+    {
+      "id": "stat-chart-race",
+      "title_zh": "动态排行榜赛跑图",
+      "title_en": "Animated Bar Chart Race",
+      "palette_path": "palettes/stat-chart-race.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FFFFFF",
+        "#131D32",
+        "#40B6B3",
+        "#F47358",
+        "#DA407C",
+        "#265AF1",
+        "#FFB734"
+      ]
+    },
+    {
+      "id": "stick-qa-history",
+      "title_zh": "火柴人一问一答史",
+      "title_en": "Stick-Figure History Q&A",
+      "palette_path": "palettes/stick-qa-history.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#507B9D",
+        "#0B2B51",
+        "#FFFCF1",
+        "#D63245",
+        "#F9C34D",
+        "#17171D"
+      ]
+    },
+    {
+      "id": "structural-load-sketch",
+      "title_zh": "建筑结构受力简图课堂",
+      "title_en": "Structural Load Sketches",
+      "palette_path": "palettes/structural-load-sketch.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#0B4067",
+        "#1C618D",
+        "#A6592E",
+        "#D3D6D8",
+        "#FF493C",
+        "#FFE451",
+        "#79F591"
+      ]
+    },
+    {
+      "id": "sunnyv2-rise-fall",
+      "title_zh": "博主兴衰与数据纪实",
+      "title_en": "Creator Rise & Fall Documentary",
+      "palette_path": "palettes/sunnyv2-rise-fall.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#000000",
+        "#FFFFFF",
+        "#CC0714",
+        "#F8BE58",
+        "#E9A28A"
+      ]
+    },
+    {
+      "id": "swiss-kinetic",
+      "title_zh": "瑞士国际主义网格排印",
+      "title_en": "Swiss Grid Typography",
+      "palette_path": "palettes/swiss-kinetic.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#F4F1EA",
+        "#0D0D0D",
+        "#FF3B00",
+        "#2563EB",
+        "#78716C"
+      ]
+    },
+    {
+      "id": "system-arch-iso",
+      "title_zh": "等距云原生架构图解",
+      "title_en": "Isometric Cloud Diagram",
+      "palette_path": "palettes/system-arch-iso.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FFFFFF",
+        "#050505",
+        "#71E1BE",
+        "#80CBFF",
+        "#EED48B",
+        "#DC362E"
+      ]
+    },
+    {
+      "id": "teded-editorial-cutout",
+      "title_zh": "绘本插画与纸艺动画",
+      "title_en": "Storybook Paper-Cut Animation",
+      "palette_path": "palettes/teded-editorial-cutout.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#86AEA2",
+        "#5FB7A5",
+        "#A5AF9D",
+        "#5C6D45",
+        "#F4AC9C",
+        "#D76343",
+        "#B5DAE3",
+        "#DACD7E",
+        "#F3AF45",
+        "#272849",
+        "#321F19"
+      ]
+    },
+    {
+      "id": "token-senate-diagram",
+      "title_zh": "棋子议政平面图",
+      "title_en": "Senate Token Diagram",
+      "palette_path": "palettes/token-senate-diagram.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#94B2CD",
+        "#DAC169",
+        "#201D19",
+        "#EDE4CF",
+        "#366BA5",
+        "#C14D3E"
+      ]
+    },
+    {
+      "id": "tool-stack-blueprint",
+      "title_zh": "一人团队黄金工具栈蓝图",
+      "title_en": "Solo Creator Tech Stack Layers",
+      "palette_path": "palettes/tool-stack-blueprint.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#0B1832",
+        "#7DE7FF",
+        "#C8FF7A",
+        "#EFF7FC",
+        "#AC9FFF"
+      ]
+    },
+    {
+      "id": "viral-retention-hook",
+      "title_zh": "黄金 3 秒完播钩子解剖",
+      "title_en": "3-Second Pattern-Interrupt Hook",
+      "palette_path": "palettes/viral-retention-hook.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FBF9F5",
+        "#EAE5DC",
+        "#E11D48",
+        "#2563EB",
+        "#14161C"
+      ]
+    },
+    {
+      "id": "vox-halftone",
+      "title_zh": "新闻地形图与荧光批注",
+      "title_en": "Editorial Halftone & Relief Map",
+      "palette_path": "palettes/vox-halftone.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#FFDB26",
+        "#FFFDF7",
+        "#131313",
+        "#E9DBBE",
+        "#8FB4B4",
+        "#183953",
+        "#231425"
+      ]
+    },
+    {
+      "id": "wealth-compounding",
+      "title_zh": "极简商业与复利图解",
+      "title_en": "Editorial Finance & Compounding",
+      "palette_path": "palettes/wealth-compounding.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#395E3D",
+        "#051B14",
+        "#FFFDF7",
+        "#F6C15A",
+        "#86BBA0"
+      ]
+    },
+    {
+      "id": "wealth-scale-skyscraper",
+      "title_zh": "三维城市尺度对比",
+      "title_en": "3D City-Scale Size Comparison",
+      "palette_path": "palettes/wealth-scale-skyscraper.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#040710",
+        "#1467D3",
+        "#FFEA19",
+        "#FF2010",
+        "#FAFCFF",
+        "#E8A62C"
+      ]
+    },
+    {
+      "id": "year-wrapped-recap",
+      "title_zh": "年度盘点几何画报",
+      "title_en": "Annual Wrapped Reel",
+      "palette_path": "palettes/year-wrapped-recap.json",
+      "palette_source": "explainer-video style.json",
+      "palette_values": [
+        "#1E0038",
+        "#FF007F",
+        "#CCFF00",
+        "#00F5D4",
+        "#FF6D00"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "potato-avatar",
+      "style_id": "desktop-stickman-studio",
+      "path": "characters/potato-avatar.json",
+      "title_zh": "土豆姐头像"
+    },
+    {
+      "id": "stickman",
+      "style_id": "desktop-stickman-studio",
+      "path": "characters/stickman.json",
+      "title_zh": "桌面火柴人"
+    }
+  ],
+  "components": [
+    {
+      "id": "desktop-bg",
+      "title_zh": "桌面背景与安全区",
+      "summary": "desktop(t:number)",
+      "path": "components/desktop-bg.json",
+      "js_path": "runtimes/desktop-stickman-studio/components/desktop-bg.js",
+      "style_ids": [
+        "desktop-stickman-studio"
+      ],
+      "exports": [
+        "desktop",
+        "bands",
+        "titles",
+        "subtitles",
+        "dock",
+        "icon"
+      ]
+    },
+    {
+      "id": "window-shell",
+      "title_zh": "窗口外壳",
+      "summary": "shell(w,h,dark)",
+      "path": "components/window-shell.json",
+      "js_path": "runtimes/desktop-stickman-studio/components/window-shell.js",
+      "style_ids": [
+        "desktop-stickman-studio"
+      ],
+      "exports": [
+        "shell",
+        "windowAt"
+      ]
+    },
+    {
+      "id": "layout-center",
+      "title_zh": "窗口内容居中排布",
+      "summary": "centerLayout(area,rows,opts) / centerRow / centerColumn / windowContent(w,h,pad)：窗口内容区里，当前已出现的一组元素水平、垂直居中；逐个出现时已出现的一组也居中，新元素出现时旧元素平滑挪位。",
+      "js_path": "runtimes/desktop-stickman-studio/components/layout-center.js",
+      "style_ids": [
+        "desktop-stickman-studio"
+      ],
+      "exports": [
+        "windowContent",
+        "centerLayout",
+        "centerRow",
+        "centerColumn"
+      ]
+    },
+    {
+      "id": "stickman",
+      "title_zh": "桌面火柴人",
+      "summary": "poseAt(x,g,h,lean,nod,lw,rw,lf,rf)",
+      "path": "characters/stickman.json",
+      "js_path": "runtimes/desktop-stickman-studio/components/stickman.js",
+      "style_ids": [
+        "desktop-stickman-studio"
+      ],
+      "exports": [
+        "poseAt",
+        "drawStick",
+        "mixPose"
+      ]
+    },
+    {
+      "id": "potato-avatar",
+      "title_zh": "土豆姐头像",
+      "summary": "potatoAvatar(ax,ay,sc=1)",
+      "path": "characters/potato-avatar.json",
+      "js_path": "runtimes/desktop-stickman-studio/components/potato-avatar.js",
+      "style_ids": [
+        "desktop-stickman-studio"
+      ],
+      "exports": [
+        "potatoAvatar"
+      ]
+    },
+    {
+      "id": "cursor-arrow",
+      "title_zh": "白色箭头光标",
+      "summary": "arrow(x,y,a,s,ghost=false)",
+      "path": "components/cursor-arrow.json",
+      "js_path": "runtimes/desktop-stickman-studio/components/cursor-arrow.js",
+      "style_ids": [
+        "desktop-stickman-studio"
+      ],
+      "exports": [
+        "arrow"
+      ]
+    },
+    {
+      "id": "sticky-note",
+      "title_zh": "暖黄便签",
+      "summary": "stickyNote(cx,cy,opts)",
+      "path": "components/sticky-note.json",
+      "js_path": "runtimes/desktop-stickman-studio/components/sticky-note.js",
+      "style_ids": [
+        "desktop-stickman-studio"
+      ],
+      "exports": [
+        "stickyNote"
+      ]
+    },
+    {
+      "id": "source-card",
+      "title_zh": "来源卡片",
+      "summary": "sourceCard(cx,cy,w,h,k,kind,title,sub,col,ck)",
+      "path": "components/source-card.json",
+      "js_path": "runtimes/desktop-stickman-studio/components/source-card.js",
+      "style_ids": [
+        "desktop-stickman-studio"
+      ],
+      "exports": [
+        "sourceCard"
+      ]
+    },
+    {
+      "id": "principle-card",
+      "title_zh": "原则卡片",
+      "summary": "principleCard(x,y,w,h,opts)",
+      "path": "components/principle-card.json",
+      "js_path": "runtimes/desktop-stickman-studio/components/principle-card.js",
+      "style_ids": [
+        "desktop-stickman-studio"
+      ],
+      "exports": [
+        "principleCard"
+      ]
+    },
+    {
+      "id": "check-badge",
+      "title_zh": "绿色勾选徽章",
+      "summary": "checkBadge(x,y,r,u)",
+      "path": "components/check-badge.json",
+      "js_path": "runtimes/desktop-stickman-studio/components/check-badge.js",
+      "style_ids": [
+        "desktop-stickman-studio"
+      ],
+      "exports": [
+        "checkBadge"
+      ]
+    },
+    {
+      "id": "x-logo",
+      "title_zh": "X 标识",
+      "summary": "xLogo(x,y,sz,col)",
+      "path": "components/x-logo.json",
+      "js_path": "runtimes/desktop-stickman-studio/components/x-logo.js",
+      "style_ids": [
+        "desktop-stickman-studio"
+      ],
+      "exports": [
+        "xLogo"
+      ]
+    }
+  ],
+  "components_by_style": {
+    "desktop-stickman-studio": [
+      "desktop-bg",
+      "window-shell",
+      "layout-center",
+      "stickman",
+      "potato-avatar",
+      "cursor-arrow",
+      "sticky-note",
+      "source-card",
+      "principle-card",
+      "check-badge",
+      "x-logo"
+    ]
+  },
+  "runtimes": {
+    "desktop-stickman-studio": {
+      "root": "runtimes/desktop-stickman-studio",
+      "load_order": [
+        "core.js",
+        "components/desktop-bg.js",
+        "components/window-shell.js",
+        "components/layout-center.js",
+        "components/stickman.js",
+        "components/potato-avatar.js",
+        "components/cursor-arrow.js",
+        "components/x-logo.js",
+        "components/check-badge.js",
+        "components/sticky-note.js",
+        "components/source-card.js",
+        "components/principle-card.js"
+      ],
+      "core": "runtimes/desktop-stickman-studio/core.js"
+    },
+    "vox-halftone": {
+      "root": "runtimes/vox-halftone",
+      "load_order": [
+        "core.js",
+        "components/paper-bg.js",
+        "components/editorial.js",
+        "components/layout-center.js"
+      ]
+    }
+  }
+}

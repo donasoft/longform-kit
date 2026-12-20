@@ -1,0 +1,16 @@
+{
+  "style_id": "science-scale-journeys",
+  "title_zh": "航天与星际尺度三维演进",
+  "source": "explainer-video style.json palette array",
+  "palette_list": [
+    "#CFD4C4",
+    "#525E69",
+    "#F9F6E8",
+    "#B1110C",
+    "#E87F36",
+    "#483C6C",
+    "#3D84B2",
+    "#112732",
+    "#000000"
+  ]
+}
